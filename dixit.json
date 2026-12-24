@@ -1,0 +1,72 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Dixit Refresh Rules (US, UK, AU)",
+  "publisher": "Libellud",
+  "year": 2021,
+  "url": "https://cdn.svc.asmodee.net/production-libellud/uploads/2022/03/DIXIT_REFRESH_RULES_US-UK-AU_BD.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal",
+   "text": "Score points as storyteller or by guessing their card. The game ends after a turn when a player reaches 30 or more points. Most points wins."
+  },
+  {
+   "title": "Your turn",
+   "text": "One player is the storyteller each turn. They give a clue about one of their cards. Other players pick a matching card, then vote for the storyteller's card."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends at the end of the turn in which a player reaches or passes 30 points. Tied players share the win."
+  }
+ ],
+ "setup": [
+  "Each player chooses a color, then takes the matching voting dial and rabbit pawn.",
+  "Each player places their rabbit pawn on the starting space of the scoring track.",
+  "Shuffle all 84 cards and deal 6 face down to each player.",
+  "Place the remaining cards face down to make the draw pile."
+ ],
+ "firstTurn": [
+  "The storyteller secretly picks one of their 6 cards and says a clue aloud. The clue is a word or phrase.",
+  "Each other player secretly picks the card from their hand that best fits the clue and gives it to the storyteller.",
+  "The storyteller shuffles the collected cards with their own and places them face up in the numbered card slots.",
+  "Each player except the storyteller secretly turns their voting dial to the number of the card they think is the storyteller's. Players cannot vote for their own card.",
+  "When everyone has voted, reveal all dials at once and place each dial on the card it points to.",
+  "The storyteller reveals which card is theirs, then points are scored as described in scoring.",
+  "Discard the cards used this turn. Each player draws back up to 6 cards from the draw pile.",
+  "The player to the storyteller's left becomes the next storyteller."
+ ],
+ "scoring": [
+  "If all players, or no player, voted for the storyteller's card: the storyteller scores 0 and each other player scores 2.",
+  "If some but not all players voted for the storyteller's card: the storyteller scores 3.",
+  "In that same case, each player who voted for the storyteller's card also scores 3.",
+  "In that same case, each player except the storyteller scores 1 bonus point for each vote on their own card.",
+  "Move each rabbit pawn forward one space on the scoring track for each point scored."
+ ],
+ "lookup": [
+  {
+   "q": "How many cards does each player hold?",
+   "a": "6 at the start of each turn. After each turn, players draw back up to 6."
+  },
+  {
+   "q": "How many cards are in the deck?",
+   "a": "84 cards."
+  },
+  {
+   "q": "Can a player vote for their own card?",
+   "a": "No."
+  },
+  {
+   "q": "What is the storyteller's clue allowed to be?",
+   "a": "Any word or phrase of any length. It can be borrowed from a poem, song or film, sung, mimed or an onomatopoeia."
+  },
+  {
+   "q": "What if every player finds the storyteller's card?",
+   "a": "The storyteller scores nothing and each other player scores 2 points."
+  },
+  {
+   "q": "What if the draw pile runs out?",
+   "a": "Shuffle the remaining cards and the discard pile together to form a new draw pile."
+  }
+ ]
+}
