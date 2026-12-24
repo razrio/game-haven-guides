@@ -1,0 +1,75 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Terraforming Mars rulebook",
+  "publisher": "FryxGames",
+  "year": null,
+  "url": "https://fryxgames.se/wp-content/uploads/2023/04/TMRULESFINAL.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal",
+   "text": "Raise temperature, oxygen and ocean to their goals. The winner has the most victory points (VP) at the end."
+  },
+  {
+   "title": "Your turn",
+   "text": "Take 1 or 2 actions, or pass: play a card, use a standard project, claim a milestone, fund an award, use a blue card action, or convert plants or heat."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends after the generation in which all three global parameters reach their goals. Then scoring happens."
+  }
+ ],
+ "setup": [
+  "Place the 9 ocean tiles on their spaces. Put the temperature, oxygen and generation markers on their start positions.",
+  "Remove Corporate Era cards (marked with a red and white icon) unless playing that variant. Shuffle the project deck.",
+  "Each player takes a player board and places a marker on 1 for each of the six production tracks, and one marker on 20 of the terraform rating (TR) track.",
+  "Deal each player 2 corporation cards and 10 project cards. Each player keeps one corporation and any project cards they want, paying 3 M€ per project card.",
+  "M€ means MegaCredits. The player who most recently won gets the first player marker.",
+  "The first generation skips the player order and research phases. The first player starts the action phase."
+ ],
+ "firstTurn": [
+  "Each generation has four phases: player order, research, action, and production.",
+  "In the research phase, draw 4 cards and buy 0 to 4 of them for 3 M€ each. Discard the rest face down.",
+  "To play a card, check its requirements, pay its cost, do its immediate effects, then place it in front of you.",
+  "Standard projects: Power plant 11 M€ (+1 energy production). Asteroid 14 M€ (+1 temperature, +1 TR). Aquifer 18 M€ (place an ocean, +1 TR).",
+  "Greenery costs 23 M€ to place a greenery tile, raising oxygen 1 step and TR 1. City costs 25 M€ and raises M€ production 1.",
+  "Sell patents lets you discard any number of cards from hand to gain that many M€.",
+  "Claim a milestone for 8 M€. Only 3 of the 5 milestones can be claimed in total, each by one player.",
+  "Production phase: energy becomes heat. Then each player gains M€ equal to their TR plus M€ production, and the other resources shown on their board."
+ ],
+ "scoring": [
+  "Your final TR is your starting score. Add the victory points (VP) from the items below.",
+  "Awards: the leader in each award gets 5 VP and the runner-up gets 2 VP. There is no runner-up bonus in a 2-player game.",
+  "Milestones: each claimed milestone is worth 5 VP.",
+  "Greenery tiles are worth 1 VP each. Each city tile is worth 1 VP for every greenery tile next to it, whoever owns it.",
+  "Cards that collect resources score their resources as VP. Then count the VP on all your other played cards, including events.",
+  "The highest total wins. A tie is broken by the most M€."
+ ],
+ "lookup": [
+  {
+   "q": "What is the terraform rating (TR)?",
+   "a": "It starts at 20. It rises each time you raise temperature, oxygen or ocean, and sets your income and basic score."
+  },
+  {
+   "q": "When does the game end?",
+   "a": "When oxygen reaches 14%, oceans reach 9 tiles and temperature reaches +8 °C. It ends after that generation's production phase."
+  },
+  {
+   "q": "How many actions can I take in a turn?",
+   "a": "One or two, in any combination. Each blue card action can be used once per generation."
+  },
+  {
+   "q": "Can I play a card whose parameter is already maxed?",
+   "a": "Yes. Skip the parameter part of the effect and do the rest."
+  },
+  {
+   "q": "What does funding an award cost?",
+   "a": "The first funder pays 8 M€, the second 14 M€, the third 20 M€. Only three awards can be funded."
+  },
+  {
+   "q": "How do I convert plants or heat?",
+   "a": "8 plants become a greenery tile, raising oxygen 1 step. 8 heat raises temperature 1 step."
+  }
+ ]
+}
