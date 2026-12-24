@@ -1,0 +1,39 @@
+{"checked": false, "source": {"title": "Zombie Kittens: The Rules", "publisher": "Exploding Kittens", "year": 2024, "url": "https://cdn.shopify.com/s/files/1/0345/9180/1483/files/EKG-ZOMB_Instructions_14MAR2024_Web.pdf"},
+"gist": [
+{"title": "Your goal", "text": "Avoid drawing an Exploding Kitten. If you draw one, you die unless you play a Zombie Kitten. The last living player wins."},
+{"title": "Your turn", "text": "Play as many or as few cards as you like, then draw one card from the Draw Pile (the face-down pile) to end your turn."},
+{"title": "When it ends", "text": "The game ends when only one player is still living. That player wins. You will never run out of cards in the Draw Pile."}
+],
+"setup": [
+"For 2 players, use only cards with a paw print symbol (24 cards). For 3 players, use only cards without one (33 cards). For 4 or 5 players, use all cards.",
+"Remove all 4 Exploding Kittens and set them aside.",
+"Remove all Zombie Kittens from the deck and give 1 to each player.",
+"Shuffle the deck and deal 7 cards face down to each player. Each player now has 8 cards.",
+"For 3 players, insert 2 Exploding Kittens back into the deck. For 4 players, insert 3. Remove any extra Exploding Kittens from the game.",
+"For 4 players, one extra Zombie Kitten is shuffled back into the deck. Then shuffle the deck and place it face down in the middle of the table."
+],
+"firstTurn": [
+"Play cards face up on the Discard Pile (the face-up pile) and follow each card's instructions.",
+"You can play as many cards as you want, one after another.",
+"Then draw the top card of the Draw Pile to end your turn.",
+"If you draw an Exploding Kitten, you can play a Zombie Kitten from your hand instead of dying.",
+"Even if you have a Zombie Kitten, you can choose not to play it and die.",
+"To play a Zombie Kitten, put it on the Discard Pile. Then secretly put the Exploding Kitten back into the Draw Pile anywhere you like.",
+"A player who dies puts the Exploding Kitten face up in front of them. They keep their hand and wait to be brought back.",
+"Play continues clockwise around the table."
+],
+"scoring": [
+"The last living player wins the game.",
+"If you explode, you lose. If you do not explode, you win.",
+"Dead players can only win if they eventually outlive you.",
+"There is no limit to the number of times you can die."
+],
+"lookup": [
+{"q": "Do I have to play my Zombie Kitten when I draw an Exploding Kitten?", "a": "No. Even if you can play a Zombie Kitten, you may choose to die instead and wait to be brought back."},
+{"q": "Who do I bring back if several players are dead?", "a": "If more than one player is dead, you choose any one dead player to bring back into the game."},
+{"q": "Can I steal a card from a dead player?", "a": "No, unless a card specifically allows it. You cannot play a Favor or a pair of Cat Cards on a dead player."},
+{"q": "What happens if I run out of cards in my hand?", "a": "Nothing special happens. There is no minimum hand size. Keep playing and you will draw at least one card on your next turn."},
+{"q": "What does a Nope card do?", "a": "It stops another player's action, except an Exploding Kitten or a Zombie Kitten. You can play a Nope on a Nope to cancel it."},
+{"q": "What is a Special Combo?", "a": "Playing a matching pair of cards with the same title lets you steal a random card from another living player. The card's own instructions are ignored."},
+{"q": "How many Zombie Kittens are there in a 4-player game?", "a": "Each player gets one, and one extra Zombie Kitten is shuffled back into the deck."}
+]}

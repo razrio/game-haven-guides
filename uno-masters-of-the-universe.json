@@ -1,0 +1,72 @@
+{
+ "checked": false,
+ "source": {
+  "title": "UNO Masters of the Universe Card Game instructions (GVY91)",
+  "publisher": "Mattel",
+  "year": null,
+  "url": "https://service.mattel.com/instruction_sheets/GVY91-Eng.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Be the first player to get rid of all your cards each round. You score points for cards your opponents still hold. First to 500 points wins."
+  },
+  {
+   "title": "Your turn",
+   "text": "Play a card matching the top discard by color, number or symbol, or play a Wild card. If you cannot, draw one card from the draw pile."
+  },
+  {
+   "title": "When the round ends",
+   "text": "A round ends when a player has no cards left. Points are scored, then a new round starts unless someone has reached 500 points."
+  }
+ ],
+ "setup": [
+  "Each player draws a card. The highest number deals. Cards with a symbol count as zero.",
+  "The dealer shuffles and deals 7 cards to each player.",
+  "Place the rest of the deck face down. This is the draw pile, the deck you draw from.",
+  "Turn the top card face up to start the discard pile. If it is an action card, its special rule applies."
+ ],
+ "firstTurn": [
+  "The player to the left of the dealer goes first.",
+  "Match the top discard by color, number or symbol. On a blue 7 you may play any blue card or any 7.",
+  "If you cannot match, draw one card. If you can play it, you may play it right away. Otherwise your turn ends.",
+  "You may choose not to play a card you could play. Then draw a card. If you can play the drawn card, you may, but no other card from your hand.",
+  "Draw Two: the next player draws 2 cards and loses their turn. Play it only on a matching color or another Draw Two.",
+  "Skip: the next player loses their turn. Play it only on a matching color or another Skip.",
+  "Reverse: the direction of play switches. Play it only on a matching color or another Reverse.",
+  "Wild: you choose the color that continues play. You may play it even if you have another playable card."
+ ],
+ "scoring": [
+  "The first player out scores points for the cards left in opponents' hands.",
+  "Number cards score their face value.",
+  "Draw Two, Reverse and Skip cards are worth 20 points each.",
+  "Wild, Wild Draw Four and Wild Power of Greyskull cards are worth 50 points each.",
+  "Rounds repeat until one player reaches 500 points. That player wins the game."
+ ],
+ "lookup": [
+  {
+   "q": "When can I play a Wild Draw Four?",
+   "a": "Only when you have no card in your hand matching the color on the discard pile. Choose a color; the next player draws 4 and loses their turn."
+  },
+  {
+   "q": "Can I challenge a Wild Draw Four?",
+   "a": "Yes, if you suspect an illegal play. The player shows you their hand. If they were guilty, they draw 4. If innocent, you draw 4 plus 2 more."
+  },
+  {
+   "q": "How do I play Wild Power of Greyskull?",
+   "a": "Hold it overhead and say 'BY THE POWER OF GREYSKULL... I HAVE THE POWER!'. Put it on the discard pile. All other players draw three cards. Choose the color that resumes play."
+  },
+  {
+   "q": "What if I forget to say UNO?",
+   "a": "When you play your next-to-last card, say 'UNO'. If you do not, and you are caught before the next player's turn, you must draw two cards."
+  },
+  {
+   "q": "What if the draw pile runs out?",
+   "a": "If no player is out of cards, shuffle the discard pile to make a new draw pile and keep playing."
+  },
+  {
+   "q": "Can a Draw Two or Wild Draw Four be the last card?",
+   "a": "Yes. The next player still draws 2 or 4 cards. Those cards count when the points are totaled."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "checked": false,
+ "source": {
+  "title": "FLIP 7 Rules (Ruleset Edition 3.1)",
+  "publisher": "USAopoly (The Op Games)",
+  "year": 2025,
+  "url": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2025/12/FLIP_7-RULES.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Be the first player to reach 200 points. You score from the Number cards in front of you. Push your luck: stay to keep your points, or hit to risk them."
+  },
+  {
+   "title": "Your turn",
+   "text": "Choose Hit to be dealt another card, or Stay to leave the round and bank your points. You may Stay as long as you have a card in front of you."
+  },
+  {
+   "title": "When it ends",
+   "text": "The round ends when all players have busted or stayed, or when someone has 7 unique Number cards. Play continues until someone reaches 200 points."
+  }
+ ],
+ "setup": [
+  "Shuffle the deck thoroughly and choose a dealer for the round.",
+  "The dealer deals one card face up to each player, including themself, in turn order.",
+  "If an Action card is dealt, stop dealing and resolve it. Then continue dealing until everyone has a card.",
+  "Keep score with pen and paper, or use the scoresheets and scoring app listed on the rules sheet."
+ ],
+ "firstTurn": [
+  "Each player in turn order may choose Hit or Stay, starting after the deal.",
+  "Hit: you are dealt another card. Put Number cards in one row, with any Score Modifier cards above them.",
+  "Bust: if you are dealt a Number card that matches one already in front of you, you bust. You are out of the round and score nothing.",
+  "Action cards (Freeze, Flip Three, Second Chance) can be played on any active player, including yourself.",
+  "Active player: anyone who has not busted or chosen to Stay.",
+  "Modifier cards are not Number cards. You cannot bust on them, and they do not count toward Flip 7.",
+  "Zero is a Number card worth no points, but it counts toward Flip 7."
+ ],
+ "scoring": [
+  "Add the values of your Number cards.",
+  "If you have an x2 card, double the Number card total first.",
+  "Then add any +2 to +10 Modifier cards and any +4 bonus points.",
+  "If you have 7 unique Number cards (Flip 7), add 15 bonus points.",
+  "The round ends when no one is active or someone gets Flip 7. Scores are added to the running totals."
+ ],
+ "lookup": [
+  {
+   "q": "What is Freeze?",
+   "a": "The player who receives it banks all their points so far and is out of the round."
+  },
+  {
+   "q": "What is Flip Three?",
+   "a": "The player must accept the next three cards, flipping them one at a time. They stop early if they bust or get Flip 7."
+  },
+  {
+   "q": "What is Second Chance?",
+   "a": "Keep it in front of you. If you are given a duplicate number, discard Second Chance and that card instead of busting. Only one may be in front of you."
+  },
+  {
+   "q": "What happens to Second Chance cards at round end?",
+   "a": "All Second Chance cards are discarded at the end of the round, even if they were never used."
+  },
+  {
+   "q": "How do I start the next round?",
+   "a": "Set this round's cards aside without shuffling them back. Pass the remaining deck to the left, and that player becomes dealer."
+  },
+  {
+   "q": "When does the game end?",
+   "a": "At the end of a round when at least one player has 200 points or more, the player with the most points wins."
+  }
+ ]
+}

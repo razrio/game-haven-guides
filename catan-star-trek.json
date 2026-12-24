@@ -1,0 +1,78 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Star Trek Catan Game Rules and Almanac (2nd Edition)",
+    "publisher": "Catan GmbH and Catan Studio",
+    "year": 2018,
+    "url": "https://www.catan.com/sites/default/files/2021-07/star_trek_catan_2nd_ed_180827.pdf"
+  },
+  "gist": [
+    {
+      "title": "Your goal",
+      "text": "Build outposts and starbases to reach 10 victory points before the others. Each player starts with 2 points from their 2 outposts."
+    },
+    {
+      "title": "Your turn",
+      "text": "Roll 2 dice for resource production, then trade, then build. You may play one development card and your support card at any time during your turn."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends at once if you have or reach 10 victory points on your own turn. You cannot win on someone else's turn."
+    }
+  ],
+  "setup": [
+    "Each player takes a color: 7 outposts, 4 habitat rings, 15 starships and a building costs card. Set 2 outposts aside as a reserve. With 3 players, do not use the red pieces.",
+    "Join the 6 frame pieces in random order, using the side with trading posts. Fill the frame with hexes placed face up at random.",
+    "Place the number tokens letter side up in alphabetical order, starting at a corner and going counterclockwise. Skip the asteroid field, then turn them over.",
+    "Place the Klingon battle cruiser on the asteroid field. Sort the resource cards into 5 face-up stacks. Shuffle the development cards face down.",
+    "Each player rolls; the highest starts. Each places an outpost on a free intersection and a starship next to it, going clockwise. Then the last player repeats this, and the others go counterclockwise.",
+    "Take resources for your second outpost, then one support card, A side up. The first taker gets A1 (Uhura), the next A2 (Scott), and so on. Place the special cards and dice beside the board."
+  ],
+  "firstTurn": [
+    "Play passes to the left, starting with the oldest player. Roll both dice first; the sum decides which planets produce.",
+    "Each outpost next to a planet with the rolled number takes 1 card of that planet's type. Each starbase takes 2 cards.",
+    "Yellow planets give food, blue water, red tritanium, green dilithium and white gas oxygen. The asteroid field produces nothing.",
+    "If you roll a 7, no one gets resources. Players with 8 or more cards discard half, rounded down. Then you move the Klingon battle cruiser and steal 1 random card from an adjacent player.",
+    "Trade with opponents by offering exchanges. Trades must be a swap, not a gift. Trade 4 identical cards to the supply for any 1 different card.",
+    "A 3:1 trading post lets you trade 3 identical cards for 1 other card. A 2:1 special trading post does the same for its one resource only.",
+    "A starship costs 1 dilithium and 1 tritanium and goes on a free space route next to your own pieces. Only one starship fits on each route.",
+    "An outpost costs 1 food, 1 dilithium, 1 tritanium and 1 oxygen. A starbase costs 3 water and 2 oxygen and is built by upgrading one of your outposts."
+  ],
+  "scoring": [
+    "Each outpost is worth 1 victory point.",
+    "Each starbase is worth 2 victory points.",
+    "Longest Supply Route is worth 2 points. It goes to the first player with a continuous line of at least 5 starships. Branches do not count.",
+    "Largest Starfleet is worth 2 points. It goes to the first player with 3 Starfleet Intervenes cards face up.",
+    "Each victory point card is worth 1 point. Keep them hidden until you reveal them to win."
+  ],
+  "lookup": [
+    {
+      "q": "Where can I build an outpost?",
+      "a": "On an empty space intersection connected to one of your starships. No neighboring intersection may hold any outpost or starbase, even yours."
+    },
+    {
+      "q": "Can I build a starbase directly?",
+      "a": "No. You upgrade an existing outpost by adding a habitat ring."
+    },
+    {
+      "q": "How many outposts can I have on the board?",
+      "a": "5 at a time. Upgrade one to a starbase to place more, up to 7 outposts and starbases in total."
+    },
+    {
+      "q": "How many development cards can I play in a turn?",
+      "a": "One. You cannot play a card you bought this turn, unless it is a VP card that brings you to 10 points."
+    },
+    {
+      "q": "Can I trade two identical cards for one?",
+      "a": "No. You may not trade identical resources, such as 2 water for 1 water."
+    },
+    {
+      "q": "Can the Klingon battle cruiser steal development cards?",
+      "a": "No. Development cards never change hands and cannot be stolen."
+    },
+    {
+      "q": "Can I use a support card on the turn I get it?",
+      "a": "No. You must wait until a later turn."
+    }
+  ]
+}

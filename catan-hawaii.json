@@ -1,0 +1,78 @@
+{
+  "checked": false,
+  "source": {
+    "title": "CATAN - Hawai'i Scenario Rules",
+    "publisher": "CATAN GmbH and CATAN Studio",
+    "year": 2023,
+    "url": "https://rozum.com.ua/upload/iblock/eec/loeju365xl3fr1wr1o97b0im7420y1x9.pdf"
+  },
+  "gist": [
+    {
+      "title": "Your goal",
+      "text": "Be the first to reach 13 victory points with 4 players, or 15 with 3 players. Points come from CATAN chits and fishing grounds."
+    },
+    {
+      "title": "Your turn",
+      "text": "Take your turn as in CATAN and Seafarers. You also catch fish with ships on fishing grounds and can use your fish."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends as soon as you reach the needed points during your own turn. You are the winner."
+    }
+  ],
+  "setup": [
+    "Each player starts with 3 settlements and 3 roads or ships.",
+    "Place your third settlement last and take its starting resources.",
+    "With 3 or 4 players, your 3 starting settlements must be on 3 different islands.",
+    "Put a CATAN chit on each intersection that shows a CATAN chit image.",
+    "Place the fish tokens face up as a supply on the large shoal next to the fishing track.",
+    "Each player takes one color, its building costs card and its fish market card, and puts the fishing boat on the starting space of the fishing track."
+  ],
+  "firstTurn": [
+    "Settlements and cities go only on round, named location spaces.",
+    "Roads go only on brown rectangular road spaces.",
+    "Ships go only on blue oval ship spaces: regular, merchant (red frame) or fishing ground (fish icon).",
+    "If you build a road or ship to a named location, you must build a settlement there before you can build the next road or ship beyond it.",
+    "Roads and ships can connect directly to each other, with no settlement between them.",
+    "A ship on a merchant space lets you trade at the rate shown on the scroll. Losing that ship loses the trade rate.",
+    "Each fishing ground ship gets 1 fish when its adjacent blue number disc is rolled. Settlements do not get fish.",
+    "Fish are not resource cards. You may not hold more than 7 fish at the end of your turn."
+  ],
+  "scoring": [
+    "Each CATAN chit is worth 1 victory point.",
+    "In a 3 or 4 player game, the first player to reach a chit intersection with a road or ship takes the chit.",
+    "A ship on a fishing ground space scores points equal to the chits shown on that space.",
+    "If that ship is removed, you lose those points and move your fishing boat back one space.",
+    "Victory is checked on your turn: 15 points with 3 players, 13 with 4."
+  ],
+  "lookup": [
+    {
+      "q": "Where can I build a settlement or city?",
+      "a": "Only on round, named location spaces."
+    },
+    {
+      "q": "Where can I build roads?",
+      "a": "Only on the brown rectangular road spaces."
+    },
+    {
+      "q": "Can a road connect straight to a ship?",
+      "a": "Yes. Roads and ships can join directly, and connected networks count toward Longest Trade Route."
+    },
+    {
+      "q": "Do I get fish from my settlement next to a blue number disc?",
+      "a": "No. Only a ship on a fishing ground space gets fish."
+    },
+    {
+      "q": "What is the fish limit?",
+      "a": "7 fish at the end of your turn. Use fish market abilities until you have 7 or fewer."
+    },
+    {
+      "q": "Can fish be stolen by the robber?",
+      "a": "No. Fish do not count toward your hand when the robber attacks, and they cannot be stolen."
+    },
+    {
+      "q": "What can I do with 3 fish?",
+      "a": "Discard 3 fish to take 1 random resource from another player, or 1 resource from the supply if you can trade 3:1."
+    }
+  ]
+}

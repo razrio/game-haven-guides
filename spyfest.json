@@ -1,0 +1,78 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Spyfest Game Rules (Hobby World edition)",
+    "publisher": "Hobby World",
+    "year": 2019,
+    "url": "https://hwint.ru/wp-content/uploads/2019/12/Spyfest_rules_eng.pdf"
+  },
+  "gist": [
+    {
+      "title": "Your goal",
+      "text": "Split into two teams. Your team's Spy must lead you to their secret Character so the other team cannot guess it first."
+    },
+    {
+      "title": "Your turn",
+      "text": "The team whose turn it is picks a Spy. The Spy describes their Character without naming it, using the Keyword only their team knows."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends when one team's standee reaches the Victory card at the end of the Red Carpet Line. That team wins."
+    }
+  ],
+  "setup": [
+    "Split into 2 teams of similar size and skill. Each team takes a Character sheet, a Keyword sheet, a marker and an Action deck, and places its Action cards face up.",
+    "Set aside the Start and Victory cards. Shuffle the other Red Carpet Line cards and lay them face up in a row between them. Put both Spy standees on Start.",
+    "Decide on Fictional or Non-Fictional characters. Put that side of the Character sheets up, then shuffle the matching Character deck face down in the middle.",
+    "Choose a Keyword deck, A or B, and put that side of the Keyword sheets up. Shuffle it face down beside the Character deck. Put unused cards back in the box.",
+    "Study the Character list together. Read the short overview for any unfamiliar character, or search online.",
+    "The team with fewer players goes first. If equal, the team with more electronic gadgets goes first; if still tied, the one with the lower charge. Use one gadget as a timer."
+  ],
+  "firstTurn": [
+    "The team whose turn it is chooses one player as the Spy.",
+    "The Spy reads aloud the effect on their team's standee card. Resolve it now or during the round, as the card says.",
+    "The Spy draws the top Character card and the top Keyword card without showing others, then passes the Keyword to their team face down.",
+    "The Spy describes the Character in the first person, using the Keyword in a way the other team will not catch.",
+    "The Spy may not refer to letters of the Keyword, details in the picture, or the sheets. They may not whisper.",
+    "The Spy may describe the Keyword's shape, materials or parts, link it to the Character's relatives or friends, or use public information.",
+    "Any player may ask the Spy a question. The Spy may refuse. Once the game is stopped, questions are no longer allowed.",
+    "Any player except the Spy may stop the game to guess. Both teams get 3 shared attempts. The other team guesses first, then the Spy's team, each with 30 seconds."
+  ],
+  "scoring": [
+    "If the Spy is revealed on the first attempt, the team gets 3 VPs and moves its standee 3 cards forward.",
+    "If the Spy is revealed on the second attempt, the team gets 2 VPs and moves its standee 2 cards forward.",
+    "If the Spy is revealed on the third attempt, the team gets 1 VP and moves its standee 1 card forward.",
+    "Only the team that names the Character correctly scores. Both teams cross that Character off their sheets.",
+    "The round ends when the Spy is guessed, when all 3 attempts fail, or when the Spy adds nothing for 1 minute."
+  ],
+  "lookup": [
+    {
+      "q": "Who can stop the game to guess?",
+      "a": "Any player except the Spy, at any point in the round."
+    },
+    {
+      "q": "Who guesses first when the game stops?",
+      "a": "The intercepting team goes first, then the Spy's team. Each team has 30 seconds."
+    },
+    {
+      "q": "What if a team does not guess when the game stops?",
+      "a": "The attempt is spent anyway."
+    },
+    {
+      "q": "Can my team's notes be shared with the Spy?",
+      "a": "No. Teammates may discuss covertly and take notes, but may not show the notes to the Spy."
+    },
+    {
+      "q": "Can the Spy answer questions after the game stops?",
+      "a": "No, unless a player has used the Ask the Spy a question Action card."
+    },
+    {
+      "q": "What does the Ask the Spy a question card allow?",
+      "a": "The Spy must answer honestly with only Yes or No. You may not ask if it is a certain Character or Keyword."
+    },
+    {
+      "q": "Do Action cards reset each round?",
+      "a": "No. Each team has 7 Action cards, each usable once, and any teammate may use one if the team agrees."
+    }
+  ]
+}

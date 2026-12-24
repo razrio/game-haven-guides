@@ -1,0 +1,40 @@
+{"checked": false, "source": {"title": "Cascadia: Landmarks Rulebook", "publisher": "Alderac Entertainment Group (Flatout Games CoLab)", "year": 2023, "url": "https://alderac.com/wp-content/uploads/2025/02/Cascadia_Landmarks_Rulebook.pdf"},
+"gist": [
+{"title": "Your goal", "text": "Landmarks is an expansion for base Cascadia. Add it to any game to earn extra points from Landmark Scoring Cards at the end."},
+{"title": "Your turn", "text": "Take your normal Cascadia turn. If a tile you place makes a habitat corridor 5 or more tiles long, you may add a Landmark Token to it."},
+{"title": "When it ends", "text": "Score the game as usual, then add your Landmark points. Write the Landmark total in the Landmarks area of the scorepad."}
+],
+"setup": [
+"Use the tile count for your player count from the rulebook chart: 44 tiles for 1 player, 45 for 2, 66 for 3, 87 for 4, 108 for 5, and 129 for 6.",
+"Follow base Cascadia setup, then give each player one extra Keystone tile. A Keystone tile shows one wildlife type and several habitat types.",
+"Choose a first player at random. Flip tiles until as many Keystone tiles as players are revealed, and lay them out where everyone can see.",
+"Starting with the last player (to the right of the first player) and going counter-clockwise, each player picks one revealed Keystone tile and adds it to their environment. Reshuffle the rest into the supply.",
+"Shuffle each of the five Landmark Scoring Card decks: Forests, Prairies, Mountains, Rivers and Wetlands. Flip over as many cards from each deck as there are players (2 for solo).",
+"Place the flipped cards near the Wildlife Scoring Cards, then place Landmark Tokens of each type equal to the player count near its deck."
+],
+"firstTurn": [
+"Take your normal Cascadia turn: draft and place a Habitat Tile, then play a Wildlife Token.",
+"A Habitat Corridor is a connected group of tiles of one habitat type (Forest, Mountain, Prairie, River or Wetlands). A single tile is also a corridor.",
+"If the tile you just placed brings a corridor to 5 or more tiles, you may place a Landmark Token of that habitat type on that tile.",
+"The Landmark Token must go on the tile you just placed, not on another tile in that corridor.",
+"You may only place one Landmark of each habitat type, so you can end the game with at most 5 Landmark Tokens.",
+"When you place a Landmark Token, select one Landmark Scoring Card from the flipped cards and place it next to your environment.",
+"A tile with a Landmark Token cannot receive a Wildlife Token. You may place this turn's Wildlife Token elsewhere, or return it to the Canvas Bag.",
+"If you place a Landmark Token on a Keystone tile, you do not gain a Nature Token."
+],
+"scoring": [
+"Score the game as usual first, then score Landmarks separately.",
+"Add up the points on each Landmark Scoring Card you selected. Your Landmark total is that sum.",
+"Some Landmark cards do not score points themselves. They add to habitat corridor scoring, and those tiles count toward majorities for that habitat type.",
+"The cards marked G and H score per corridor of one habitat type. Card G counts single-tile corridors; card H needs at least two tiles.",
+"Card K scores at most 5 points and never goes negative. With 6 or more corridors of its habitat type, it scores 0.",
+"Card L has no conditions and simply scores 3 points."
+],
+"lookup": [
+{"q": "Do I need base Cascadia to play Landmarks?", "a": "Yes. Landmarks is an expansion that can be added to any game of Cascadia. Base game setup, gameplay and scoring apply except where Landmarks changes them."},
+{"q": "Can I mix the new tiles with base Cascadia tiles?", "a": "Yes. New Habitat and Starter Habitat tiles can be shuffled with base tiles, and new wildlife tokens go in the Canvas Bag with base tokens."},
+{"q": "How many Landmark Tokens can I get in a game?", "a": "At most one of each of the five habitat types, so a maximum of 5 Landmark Tokens."},
+{"q": "Does a corridor need to be exactly 5 tiles?", "a": "No. Placing a tile that brings a corridor to 5 or more tiles qualifies for a Landmark Token."},
+{"q": "Can a tile with a Landmark Token still get a Wildlife Token?", "a": "No. Once a Landmark Token is on a tile, no Wildlife Token can be placed on that tile, now or on later turns."},
+{"q": "Do I gain a Nature Token for a Landmark on a Keystone tile?", "a": "No. Placing a Landmark Token on a Keystone tile means you do not gain a Nature Token."}
+]}

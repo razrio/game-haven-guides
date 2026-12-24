@@ -1,0 +1,38 @@
+{"checked": false, "source": {"title": "Anomia Directions (First Edition)", "publisher": "Anomia Press, LLC", "year": 2009, "url": "https://cdn.shopify.com/s/files/1/0563/2897/8616/files/anomia_directions_-_final_082109_copy.pdf"},
+"gist": [
+{"title": "Your goal", "text": "Win the most cards by winning Face-Offs. A Face-Off is a race to name a correct example of the category shown on the other player's card."},
+{"title": "Your turn", "text": "Draw a card from either Draw Pile and flip it face up in front of you. Keep drawing in clockwise order until two players' symbols match."},
+{"title": "When it ends", "text": "The round ends when the Draw Piles are used up. The player with the most cards in their Winning Pile wins the round."}
+],
+"setup": [
+"Sit in a circle and take one deck from the box. Shuffle it 5 or 6 times.",
+"Split the deck into two piles and place them within easy reach of everyone. These are the Draw Piles.",
+"Optional: pass a small token, such as a coin, around the circle to show whose turn it is.",
+"The person who shuffled takes the first turn."
+],
+"firstTurn": [
+"Draw a card from either Draw Pile and flip it face up so everyone can see it. Each card shows some text and a symbol.",
+"If there is no match, the next player draws, going clockwise.",
+"If you already have a card in play, flip the new card on top of it. The stack of cards in front of you is your Play Pile.",
+"A match happens when two players' top cards show the same symbol.",
+"A Face-Off is a race: each player names a correct example of the category on the other player's card. The first to finish a correct answer wins.",
+"The winner takes the loser's top card and places it face down in their own Winning Pile. The winner's top card stays in place.",
+"The loser's Play Pile may now show a new top card. Check for any new matches before drawing; drawing waits until all possible Face-Offs are played.",
+"Play continues clockwise after each Face-Off or Cascade (a chain of Face-Offs)."
+],
+"scoring": [
+"Each card you win in a Face-Off goes into your Winning Pile.",
+"When the Draw Piles run out, count the cards in each player's Winning Pile.",
+"The player with the most cards in their Winning Pile wins the round.",
+"Tie-Breaker: if two players tie in a Face-Off, a third player draws a card and flips it for the two tied players. The Tie-Breaker winner takes the loser's card from the original Face-Off.",
+"If a Wild Card is drawn for a Tie-Breaker, put it back into one of the Draw Piles and draw again."
+],
+"lookup": [
+{"q": "Does a Wild Card start a Face-Off?", "a": "Yes. A Wild Card shows two symbols. If both symbols are on top of two players' Play Piles, those two players must Face-Off."},
+{"q": "How many Wild Cards can be in play at once?", "a": "Only one. A new Wild Card stays in play until another Wild Card covers it."},
+{"q": "Who decides a disputed answer?", "a": "A group vote, called by the loser of the Face-Off. The group may use dictionaries, magazines, or the internet to settle it."},
+{"q": "What counts as a correct answer?", "a": "Usually common knowledge. It can be real or fictional, current or historical, as long as the group generally recognizes it as true."},
+{"q": "What is the no-repeat rule?", "a": "The group may agree to it. Once an answer is said in a round, it cannot win another Face-Off that round, unless it fits a different card."},
+{"q": "What if a match goes unnoticed?", "a": "Another player may prompt the matching players to look more closely. Drawing cannot continue until all possible Face-Offs are played."},
+{"q": "How do I flip my card?", "a": "Flip it quickly so everyone sees it at once. You may not peek at your card, and you must keep your hands out of the way, or you lose your turn."}
+]}

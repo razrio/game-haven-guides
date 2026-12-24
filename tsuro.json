@@ -1,0 +1,75 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Tsuro Game Rules",
+    "publisher": "Calliope Games",
+    "year": null,
+    "url": "https://www.dover.nh.gov/Assets/government/city-operations/library/borrow/library-of-things/Tsuro_Rules.pdf"
+  },
+  "gist": [
+    {
+      "title": "Your goal",
+      "text": "Lay path tiles so your path stays on the board. Be the last marker left on the board to win."
+    },
+    {
+      "title": "Your turn",
+      "text": "Play one tile next to your marker, move the markers along the paths, then draw back up to three tiles."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends when one marker is left. If all tiles are played with two or more markers left, those players tie."
+    }
+  ],
+  "setup": [
+    "Lay out the game board. Each player chooses a marker. Set the dragon tile aside.",
+    "Shuffle the path tiles and deal three face down to each player. You may look at your own hand at any time.",
+    "Stack the remaining path tiles face down as the draw pile.",
+    "The oldest player places a marker on any start mark on the outer edge, then the others go clockwise until everyone has placed one."
+  ],
+  "firstTurn": [
+    "Each turn has three parts in order: play a tile, move the markers, then draw tiles.",
+    "Choose one tile from your hand and place it on an open square next to your marker. You may turn it in any direction.",
+    "Move your marker to the open end of the path you just extended.",
+    "Then move every other marker next to the new tile to the open end of its own path.",
+    "A player is eliminated when the open end of their path reaches the board edge. Their hand tiles are shuffled into the draw pile.",
+    "Do not connect your own path to the board edge unless no other move is possible.",
+    "Only the active player draws at the start, replacing the tile just played.",
+    "Later, starting with the active player and going clockwise, each player with fewer than three tiles draws until everyone has three or the pile is empty."
+  ],
+  "scoring": [
+    "Tsuro has no points. You win only by being the last marker on the board.",
+    "If two players' paths run into each other, both players are eliminated.",
+    "If every tile has been played and two or more markers remain, those players tie for the win.",
+    "If all remaining players are eliminated on the same move, those players tie for the win."
+  ],
+  "lookup": [
+    {
+      "q": "How many players can play?",
+      "a": "Two to eight players."
+    },
+    {
+      "q": "Can I move a tile after placing it?",
+      "a": "No. Once a tile is placed, it cannot be moved for the rest of the game."
+    },
+    {
+      "q": "Can I move my path off the board on purpose?",
+      "a": "Only if no other move is possible. Otherwise, you should not connect your path to the edge."
+    },
+    {
+      "q": "What happens to tiles from an eliminated player?",
+      "a": "They are shuffled into the draw pile. If there is no draw pile, form one from those tiles."
+    },
+    {
+      "q": "What is the dragon tile for?",
+      "a": "It marks who draws first once the draw pile is empty. The first player who cannot draw takes it, and that player draws first when tiles return."
+    },
+    {
+      "q": "Can I look at my hand?",
+      "a": "Yes, at any time."
+    },
+    {
+      "q": "Can I take the dragon tile from another player?",
+      "a": "No. It can only be passed to you when that player gives it up."
+    }
+  ]
+}
