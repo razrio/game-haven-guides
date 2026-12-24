@@ -1,0 +1,75 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Wavelength Rulebook",
+  "publisher": "CMYK",
+  "year": 2019,
+  "url": "https://www.northstreetgames.com/images/Rulebooks/Wavelength-Rulebook.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal",
+   "text": "Two teams compete to guess the hidden target's position on a spectrum, earning points for correct guesses."
+  },
+  {
+   "title": "Turn",
+   "text": "Psychic gives a clue between two concepts, teammates discuss and turn the dial, then the other team guesses left or right, followed by reveal and scoring."
+  },
+  {
+   "title": "End",
+   "text": "Game ends when a team reaches 10 points; if tied, each team takes a sudden‑death turn to break the tie."
+  }
+ ],
+ "setup": [
+  "Unbox the device, place the screen and wheel on the table.",
+  "Shuffle the wavelength cards and place the deck face‑down.",
+  "Each team places its scoring marker at the start (0 for the first team, 1 for the second).",
+  "Determine the first Psychic, either by random choice or previous round order.",
+  "Flip the top card to reveal the two spectrum concepts for the first round."
+ ],
+ "firstTurn": [
+  "The first team to give a clue starts with 0 points.",
+  "The opposing team starts with 1 point."
+ ],
+ "scoring": [
+  "If the dial rests within a team's colored target area, that team scores the number of points shown on that wedge (2‑4).",
+  "The opposing team scores 1 point if they correctly guess whether the target is left or right of the dial.",
+  "If the Psychic's team lands exactly on the 4‑point wedge, the opposing team cannot score that round.",
+  "A team that scores 4 points while still losing immediately gets another turn (catch‑up rule).",
+  "The game ends when a team reaches 10 points; a tie triggers sudden‑death."
+ ],
+ "lookup": [
+  {
+   "q": "How should a clue be given?",
+   "a": "The clue must be conceptually between the two concepts on the card, without using numbers, percentages, or words from the card."
+  },
+  {
+   "q": "What happens if the target is partially hidden?",
+   "a": "If the centre wedge is not visible, close the screen and spin again; a sliver on the edge is valid."
+  },
+  {
+   "q": "Can a team use percentages or numbers as clues?",
+   "a": "No, numeric suggestions are discouraged and may be penalised."
+  },
+  {
+   "q": "How is the left/right guess made?",
+   "a": "The opposing team places a marker in the LEFT or RIGHT slot after the dial is set."
+  },
+  {
+   "q": "What is the catch‑up rule?",
+   "a": "If a team scores 4 points and is still behind, they take another turn immediately."
+  },
+  {
+   "q": "How is a tie broken after reaching 10 points?",
+   "a": "Each team gets a sudden‑death turn; the team with more points that round wins."
+  },
+  {
+   "q": "Can the Psychic give additional clues after the clue phase?",
+   "a": "No, the Psychic must remain silent after giving the clue."
+  },
+  {
+   "q": "What if a team disagrees on dial position?",
+   "a": "Discussion is free; the team decides together when to finalize the dial."
+  }
+ ]
+}
