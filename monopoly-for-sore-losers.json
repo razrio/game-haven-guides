@@ -1,0 +1,79 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Monopoly For Sore Losers Instructions",
+    "publisher": "Hasbro",
+    "year": 2020,
+    "url": "https://instructions.hasbro.com/api/download/E9972_en-us_Monopoly-For-Sore-Losers-Board-Game-for-Ages-8-and-Up.pdf"
+  },
+  "gist": [
+    {
+      "title": "Goal",
+      "text": "Buy properties and collect rent, then have the most cash when the game ends. Sore loser coins help you come back from bad luck."
+    },
+    {
+      "title": "Your turn",
+      "text": "Roll both dice and move clockwise that many spaces. Carry out the space you land on. Doubles let you roll again, but three doubles in a row sends you to Jail."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends when all properties are bought and every player has made it back to GO. Then the player with the most cash wins."
+    }
+  ],
+  "setup": [
+    "Choose a Banker. The Banker keeps the Bank's money, Houses, Hotels and Title Deed cards.",
+    "Each player takes two sore loser coins. Place the rest of the coins beside the board.",
+    "Each player chooses a token and a reference card. Place your token on GO and your reference card in front of you.",
+    "Shuffle the Chance cards and the Community Chest cards separately. Place each deck face down on its board space.",
+    "Place the Title Deed cards next to their matching board spaces.",
+    "Put the dice by the gameboard. Each player rolls both dice; the lowest roller starts, and play moves to the left."
+  ],
+  "firstTurn": [
+    "Roll both dice and move your token clockwise that many spaces.",
+    "Carry out the rules of the space you land on.",
+    "On an unowned property, you must buy it at the board price or the Banker auctions it. Bids start at 10 and go up by at least 1.",
+    "Whenever you pay rent, pay taxes or bills, or go to Jail, take one sore loser coin from the Bank.",
+    "You can hold at most four sore loser coins. Trade in all four at the start of any of your turns to take the MR. MONOPOLY token.",
+    "Go To Jail moves your token to Jail at once. Your turn ends, and you do not collect 200 for passing GO.",
+    "When you pass or land on GO, collect 200 from the Bank.",
+    "Land on Free Parking to steal one sore loser coin from any player."
+  ],
+  "scoring": [
+    "Once all players reach GO, in turn order, each player collects rent for each of their properties.",
+    "Then count your cash. The player with the most cash wins, sore loser or not.",
+    "Owning every street in a color set doubles the rent on those streets.",
+    "A street can hold at most four Houses. Houses must stay on their street for the rest of the game.",
+    "Once a color set has four Houses on every street, you may upgrade each street to one Hotel by returning its four Houses.",
+    "If you are MR. MONOPOLY at the end and land on a player who reached GO, you may not steal a property from them."
+  ],
+  "lookup": [
+    {
+      "q": "What if I can't pay what I owe?",
+      "a": "Try to raise money by mortgaging properties or selling them to other players. If you are still in debt, you are bankrupt and out of the game."
+    },
+    {
+      "q": "How do I get out of Jail?",
+      "a": "Pay 50 at the start of your next turn, use a Get Out of Jail Free card, or roll doubles on your next turn. Try for up to three turns."
+    },
+    {
+      "q": "What does MR. MONOPOLY do?",
+      "a": "After you trade in four sore loser coins, you take the MR. MONOPOLY token. Instead of paying rent or taxes, you collect them."
+    },
+    {
+      "q": "Can I have more than four sore loser coins?",
+      "a": "No. If you already have four and need to collect one, do nothing."
+    },
+    {
+      "q": "Can I trade with other players?",
+      "a": "Yes. You can buy, sell or swap property and sore loser coins at any time, for cash, property, coins, or Get Out of Jail Free cards."
+    },
+    {
+      "q": "Who bids at an auction?",
+      "a": "Anyone may bid, and turn order does not matter. The highest bidder pays the Bank. If nobody bids, the property stays with the Bank."
+    },
+    {
+      "q": "Does a mortgaged property collect rent?",
+      "a": "No. Rent cannot be collected on mortgaged properties."
+    }
+  ]
+}

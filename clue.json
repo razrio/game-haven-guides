@@ -1,0 +1,83 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Clue Classic Detective Game Instruction Book",
+  "publisher": "Hasbro (Parker Brothers)",
+  "year": 2002,
+  "url": "https://instructions.hasbro.com/api/download/00045_en-gb_clue-game.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal",
+   "text": "Find out which suspect, weapon and room are in the Case File envelope. Use suggestions and what other players show you to work it out by elimination."
+  },
+  {
+   "title": "Your turn",
+   "text": "Roll the dice and move your pawn, or use a secret passage. When you enter a room, make a suggestion about that room, a suspect and a weapon."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends when someone makes a correct accusation of all three cards. A wrong accusation means you can no longer win, but you still show cards."
+  }
+ ],
+ "setup": [
+  "Each player takes the suspect pawn nearest their START space and places it there. Place any unused suspect pawns on their start spaces.",
+  "Place each of the six weapons in a different room. Choose any six of the nine rooms.",
+  "Place the empty envelope marked Case File CONFIDENTIAL on the stairs in the center of the board.",
+  "Sort the cards into suspects, rooms and weapons. Shuffle each pile and place it face down. Secretly take the top card from each pile and put it in the envelope.",
+  "Shuffle the remaining cards together and deal them face down, clockwise. Some players may get more cards than others.",
+  "Look at your own cards in secret. Take a detective notebook sheet, fold it, and check off your cards."
+ ],
+ "firstTurn": [
+  "Miss Scarlet always goes first. Play then passes to the left.",
+  "Roll the dice and move your pawn that many squares, horizontally or vertically. You may not move diagonally.",
+  "You may not enter or pass through a square occupied by another suspect. You may not enter the same square twice in one turn.",
+  "If you start your turn in a corner room, you may use the secret passage to the opposite corner room instead of rolling.",
+  "A door is not a square. As soon as you enter a room, stop moving, even if dice are left over.",
+  "As soon as you enter a room, make a suggestion. Move one suspect and one weapon into that room, then name the room, suspect and weapon.",
+  "You must be in the room you name. Your own pawn counts as a suspect, just like the others.",
+  "Opponents try to disprove it, starting with the player on your left. Each shows you only one matching card, and only you see it."
+ ],
+ "scoring": [
+  "To accuse, say: I accuse (suspect) of committing the crime in the (room) with the (weapon). You may name any room, even one you are not in.",
+  "You may make only one accusation per game.",
+  "Then look secretly at the envelope. If all three named cards are in it, you win. Show the three cards to everyone.",
+  "If any named card is not in the envelope, return all three cards secretly. You can no longer move or win.",
+  "After a wrong accusation, you still show cards to disprove suggestions. Opponents may still move your pawn for their suggestions.",
+  "If no one can disprove your suggestion, you may end your turn or make an accusation right away."
+ ],
+ "lookup": [
+  {
+   "q": "Can I suggest the same room again?",
+   "a": "Only after a change. You must enter a different room, or re-enter the room you last left sometime after your next turn."
+  },
+  {
+   "q": "Can I name cards from my own hand?",
+   "a": "Yes. You may name cards you hold to gain information or mislead opponents."
+  },
+  {
+   "q": "Can I suggest a suspect or weapon already in the room?",
+   "a": "Yes. If it is already there, you do not need to move it into the room."
+  },
+  {
+   "q": "What if a suggestion moved my pawn?",
+   "a": "On your next turn, you may move normally, or make a suggestion for that room without rolling the dice."
+  },
+  {
+   "q": "Can I suggest and accuse in one turn?",
+   "a": "Yes. You may make a suggestion followed by an accusation on the same turn."
+  },
+  {
+   "q": "What if opponents block every door?",
+   "a": "You must stay in the room until someone moves and a door is unblocked. You may not pass a door blocked by an opponent's pawn."
+  },
+  {
+   "q": "Can I skip a turn to stay in a room?",
+   "a": "No. You may not forfeit a turn to remain in a particular room."
+  },
+  {
+   "q": "Can I accuse when I am not in the room?",
+   "a": "Yes. Unlike a suggestion, an accusation may name any room, and your pawn does not need to be there."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Monopoly Classic game instructions (C1009)",
+  "publisher": "Hasbro",
+  "year": 2021,
+  "url": "https://consumercare.hasbro.com/api/download/C1009_en-us"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Buy properties, collect rent from other players and grow your holdings. The last player with money, after all others go bankrupt, wins."
+  },
+  {
+   "title": "Your turn",
+   "text": "Roll both dice and move clockwise that many spaces. Then carry out the rule of the space you land on. Rolling a double gives another turn."
+  },
+  {
+   "title": "When the game ends",
+   "text": "A player who cannot pay their debts goes bankrupt and is out. Play continues until only one player is left, and that player wins."
+  }
+ ],
+ "setup": [
+  "Choose a Banker. The Banker looks after the Bank's money, houses, hotels, Title Deed cards and auctions.",
+  "Shuffle the Community Chest cards and the Chance cards separately. Place each deck face down on its board space.",
+  "Each player chooses a piece and places it on GO.",
+  "The Banker gives each player money from the Money Pack, totalling £1,500.",
+  "Put the dice by the gameboard, with the houses and hotels.",
+  "Keep the Title Deed cards with the Bank until someone buys them."
+ ],
+ "firstTurn": [
+  "Each player rolls both dice. The highest roller starts, and play moves to the left.",
+  "On your turn, roll both dice and move your piece clockwise that many spaces. Carry out the rule of that space.",
+  "Unowned street, station or utility: you must buy it or auction it. To buy, pay the board price and take its Title Deed card.",
+  "To auction, the Banker starts bidding at £10. Anyone may raise the bid by at least £1. The highest bidder pays the Bank.",
+  "Landing on a property owned by another player: they must ask for rent before the next player rolls. If they don't ask, you pay nothing.",
+  "Streets: pay the rent on the street's Title Deed card. Stations: rent depends on how many stations the owner has.",
+  "Utilities: roll the dice. With one utility, rent is 4 times the roll. With two utilities, rent is 10 times the roll.",
+  "If you roll a double, roll again and take another turn. Three doubles in a row send you straight to Jail."
+ ],
+ "scoring": [
+  "Colour sets: when you own every street in a colour set, you can double the rent on those streets.",
+  "Build evenly: you cannot build a second House on a street until each street in the set has one. Maximum four Houses per street.",
+  "Hotel: once each street in the set has four Houses, pay the Hotel cost, return the four Houses to the Bank and place one Hotel.",
+  "Mortgage: first sell all buildings in the colour set to the Bank at half cost. Then turn the Title Deed face down and collect its mortgage value.",
+  "Rent cannot be collected on mortgaged properties. Unmortgaged streets in the set can still collect the increased rent.",
+  "Bankruptcy to the Bank: return all your properties to the Bank, cancel mortgages and auction the properties. You are then out."
+ ],
+ "lookup": [
+  {
+   "q": "How much do I collect for passing GO?",
+   "a": "£200 from the Bank when you pass or land on GO. Passing GO by being sent to Jail does not pay."
+  },
+  {
+   "q": "How do I get out of Jail?",
+   "a": "Pay £50 at the start of your next turn, use a Get Out of Jail Free card, or roll a double. After three turns without a double, pay £50 and move with your last roll."
+  },
+  {
+   "q": "Can I still collect rent while in Jail?",
+   "a": "Yes. You can still collect rent, bid in auctions, buy Houses and Hotels, mortgage and trade while in Jail."
+  },
+  {
+   "q": "Do I get money for landing on Free Parking?",
+   "a": "No. Nothing happens on Free Parking. Never put cash in the centre of the board."
+  },
+  {
+   "q": "Can I sell buildings to another player?",
+   "a": "No. Buildings can only be sold to the Bank, for half their cost."
+  },
+  {
+   "q": "Who gets the last House or Hotel?",
+   "a": "If several players want it, the Banker auctions it. Bidding starts at £10 and rises by at least £1."
+  },
+  {
+   "q": "Can I trade property with other players?",
+   "a": "Yes, at any time. Sell all buildings in a colour set to the Bank before selling or trading a street."
+  }
+ ]
+}

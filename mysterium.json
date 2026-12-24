@@ -1,0 +1,75 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Mysterium rules (Refresh edition)",
+  "publisher": "Libellud",
+  "year": 2025,
+  "url": "https://cdn.svc.asmodee.net/production-libellud/uploads/2025/11/MYST_REFRESH_RULES_EN-1.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Psychics work together to find the ghost's murderer before the seventh hour. The ghost gives visions as picture cards, but may not speak."
+  },
+  {
+   "title": "Your turn",
+   "text": "The ghost gives each psychic a Vision. The psychics discuss and place their Intuition pawn on the card they think is meant for them."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends when the psychics pick the culprit's Trail in the final round, or when the hand on the Pocket Watch passes the seventh hour."
+  }
+ ],
+ "setup": [
+  "Assign one player as the ghost. All other players are psychics.",
+  "The ghost sets the game screen in front of them, hides the Vision deck behind it, and places the 3 Candle markers on top.",
+  "Psychics place the Character, Location, Object and Final Progress boards in the center of the table.",
+  "Each psychic picks a color, takes the matching envelope and Psychic token, and places their Intuition pawn on the Character Progress board.",
+  "Choose one psychic to count rounds. They take the Pocket Watch and set the hand to the first hour.",
+  "Psychics place 8 Character cards face up. The ghost places 1 matching ghost card per psychic on the game screen, then returns the rest unseen to the box."
+ ],
+ "firstTurn": [
+  "The ghost draws a hand of 7 Vision cards and keeps them secret behind the game screen.",
+  "The ghost chooses a psychic and picks up to 7 Vision cards for them. Each card should relate to the target card by theme, element, composition or color.",
+  "The ghost gives the envelope of Vision cards to that psychic. Each psychic must get a Vision once per round.",
+  "The ghost may not speak, gesture, or comment. They may only give Visions.",
+  "The psychic's Intuition pawn decides which card they must guess. On the Character board it is the Character card.",
+  "Psychics discuss the Visions and move their Intuition pawn onto the card they think is theirs.",
+  "A card can be the target of only one psychic. If two pawns sit on the same card, one is wrong.",
+  "Resolution: each psychic asks the ghost if they are right. One knock means yes, two knocks means no."
+ ],
+ "scoring": [
+  "A correct guess moves that psychic's Intuition pawn to the next board. The card goes into their envelope.",
+  "A wrong guess returns the pawn to the board it was on at the start of the round.",
+  "Each round the Pocket Watch hand moves forward 1 hour. Reaching the seventh hour means all players lose.",
+  "Once every psychic has completed their Trail, the psychics move to the final round.",
+  "The ghost flips the Psychic token to reveal the culprit's Trail. If the psychics pick it, all players win.",
+  "If the psychics pick the wrong Trail, all players lose."
+ ],
+ "lookup": [
+  {
+   "q": "What is a Candle marker?",
+   "a": "The ghost has 3 Candle markers. Discarding one lets the ghost discard up to 7 cards from their hand and draw that many. They can be used in the final round too."
+  },
+  {
+   "q": "What if a psychic guessed wrong last round?",
+   "a": "The ghost adds 1 or more new cards to that psychic's previous Vision. They may also discard any old cards they think are misleading."
+  },
+  {
+   "q": "What if the Vision deck runs out?",
+   "a": "If the ghost cannot complete their hand, they shuffle all discarded Vision cards to form a new draw pile."
+  },
+  {
+   "q": "Can psychics who finished their Trail still help?",
+   "a": "Yes. Their Trail is complete, so they get no new Vision, but they can help others guess their cards."
+  },
+  {
+   "q": "How does the 3-player variant work?",
+   "a": "Each psychic chooses two colors and takes both sets of components. The game plays as if there were 4 psychics."
+  },
+  {
+   "q": "How does the ghost know if a guess is right?",
+   "a": "The psychic asks, and the ghost answers by knocking under the table: one knock for yes, two for no."
+  }
+ ]
+}

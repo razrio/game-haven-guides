@@ -1,0 +1,83 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Werewolves: The Pact, English Rules",
+  "publisher": "Asmodee",
+  "year": 2022,
+  "url": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_EN_Rules.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal",
+   "text": "Villagers win by eliminating every Werewolf. Werewolves win by eliminating all other players. Loners have their own goal."
+  },
+  {
+   "title": "Your turn",
+   "text": "The game alternates night and day. At night, your character may act when called. By day, debate, then vote to eliminate one player."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends when one side reaches its victory condition. An eliminated player reveals their card and stays silent for the rest of the game."
+  }
+ ],
+ "setup": [
+  "Choose a moderator. The moderator does not play, and leads the game by calling characters and running votes.",
+  "The moderator prepares the character cards for the players in the game.",
+  "Deal each player one character card face down. Each player looks at it secretly and must never reveal it.",
+  "If you use Buildings, deal each player a possible Building token too. Buildings give a public identity and an extra power.",
+  "Prepare any special characters in play, such as the Thief, Actor and Gypsy, as the preparation list on the last page shows.",
+  "Keep the character call order chart from the last page to call characters in the right order."
+ ],
+ "firstTurn": [
+  "Night starts. The moderator says the village goes to sleep, and every player closes their eyes.",
+  "The moderator calls each night character in turn. That player opens their eyes, uses their power, then closes them.",
+  "On the first night, Cupid picks two players as Lovers. The Lovers open their eyes briefly to recognize each other.",
+  "The Werewolves wake together and choose one player to devour. They cannot choose a Werewolf. If they do not agree, nobody is eaten.",
+  "The Seer picks one player each night. The moderator shows the Seer that card only.",
+  "The Witch may use a healing potion on the player just attacked, and a poison potion on one player. Each potion works once per game.",
+  "The Defender protects one player each night, including themselves. The Defender cannot protect the same player two nights in a row.",
+  "Morning: the moderator says the village wakes up and reveals the victims. Then the village debates, votes, and the next night begins."
+ ],
+ "scoring": [
+  "Village vote: each player points at a suspect. The player with the most votes is eliminated and reveals their card.",
+  "If the vote is tied, nobody is eliminated. The Sheriff's vote counts as two and decides a tie.",
+  "Lovers: if one Lover is eliminated, the other dies immediately of grief.",
+  "Hunter: when eliminated or eaten, the Hunter immediately chooses one more player, who is also eliminated.",
+  "Werewolves win when they eliminate all other players while at least one Werewolf is still alive.",
+  "Villagers win when every Werewolf is eliminated while at least one Villager is still alive. Loners win only by completing their own objective."
+ ],
+ "lookup": [
+  {
+   "q": "Can a Werewolf be eaten at night?",
+   "a": "No. The Werewolves cannot choose a Werewolf as their victim during their feast."
+  },
+  {
+   "q": "What happens to the Elder when attacked?",
+   "a": "The Elder survives the first werewolf attack and dies only on the second. A vote, poison, the Hunter or the razor eliminates the Elder at once, but then the Villagers lose their special abilities."
+  },
+  {
+   "q": "Can the Witch use a potion on herself?",
+   "a": "Yes, she may use either potion on herself. Her healing potion does not remove the Piper's charm or the Cursed Wolf-Father's infection."
+  },
+  {
+   "q": "What if a Lover is a Villager and the other is a Werewolf?",
+   "a": "The pair's goal changes. They must eliminate all other players, and they win if they are the only two left."
+  },
+  {
+   "q": "What happens when the Sheriff is eliminated?",
+   "a": "The Sheriff chooses a successor with their dying breath."
+  },
+  {
+   "q": "Can I vote against a Lover?",
+   "a": "No. A Lover cannot vote to lynch their partner, even as a bluff."
+  },
+  {
+   "q": "What does the Little Girl do?",
+   "a": "She may open her eyes slightly at night to spy on the Werewolves. While she is in play, all players must avoid covering their faces during the night."
+  },
+  {
+   "q": "Does the Defender protect against the Piper?",
+   "a": "No. The Defender's protection does not work against the Piper's charm or the Cursed Wolf-Father's infection."
+  }
+ ]
+}

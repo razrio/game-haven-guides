@@ -1,0 +1,79 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Marvel United rulebook (MUN001)",
+  "publisher": "CMON",
+  "year": 2020,
+  "url": "https://www.cmon.com/wp-content/uploads/2023/06/Marvel_United_Rulebook-1.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "The Heroes work together to stop a Villain's master plan. They must complete missions first, then defeat the Villain by removing all its Health."
+  },
+  {
+   "title": "Your turn",
+   "text": "Draw a card, play one Hero card to the end of the Storyline, then resolve the actions shown on that card and the previous Hero card."
+  },
+  {
+   "title": "When the game ends",
+   "text": "Heroes win when the Villain is defeated. Heroes lose if the Villain completes its master plan or a Hero starts a turn with no cards left."
+  }
+ ],
+ "setup": [
+  "Place the Mission Guide in the center of the table. Put the 3 Mission cards on its bottom slots, in any order.",
+  "Choose a Villain. New players should try Red Skull. Place its Villain Dashboard on the top slot of the Mission Guide.",
+  "Randomly pick 6 Locations and place them around the Mission Guide. Fill marked slots with Civilian or Thug tokens as shown.",
+  "Shuffle the Villain's Threat cards. Place 1 face up on each Location, covering its End of Turn effect.",
+  "Shuffle the Villain's Master Plan deck and place it face down next to a random Location. Place the Villain piece in that Location.",
+  "Each player picks a Hero, places the Hero piece on the Location opposite the Villain, shuffles the Hero deck and draws 3 cards."
+ ],
+ "firstTurn": [
+  "The Villain always takes the first turn. Draw the top Master Plan card and place it face up. This starts the Storyline.",
+  "Move the Villain clockwise by the number of Locations shown on the card. If a Threat card is on its final Location, resolve that Threat's effect.",
+  "Activate the BAM! effect on the Villain Dashboard and on any Threat cards.",
+  "Add the Thug and Civilian tokens shown, going clockwise. On each Location, place Thugs first, then Civilians.",
+  "If a Location has no room for a token, resolve the Overflow effect on the Villain Dashboard.",
+  "Resolve the Master Plan card's Special Effect last, if possible.",
+  "Heroes choose who starts. Then players take turns clockwise, with the Heroes acting after the Villain's card is fully resolved.",
+  "Each Hero turn: draw a card, play a card to the end of the Storyline, resolve actions, then use one Location effect."
+ ],
+ "scoring": [
+  "Heroes must complete at least 2 of the 3 Missions before they can damage the Villain.",
+  "Heroes win when the Villain's Health is reduced to zero after the second Mission is complete.",
+  "Heroes lose if the Villain completes its master plan, such as the Villainous Plot on its Dashboard.",
+  "Heroes also lose if the Villain must draw a Master Plan card and its deck is empty.",
+  "Heroes also lose if any Hero starts its turn with no cards in its deck and hand.",
+  "Completing the third Mission is optional. If done, every player draws 1 card immediately."
+ ],
+ "lookup": [
+  {
+   "q": "What is the Storyline?",
+   "a": "The row of Master Plan cards and Hero cards in play order. Each new card goes to the right of the last card."
+  },
+  {
+   "q": "When are new Master Plan cards added?",
+   "a": "After every 3 Hero cards. After the first Mission is complete, after every 2 Hero cards."
+  },
+  {
+   "q": "What happens when a Hero takes damage?",
+   "a": "For each damage, the Hero discards 1 card from hand to the bottom of its deck. Discarding the last card KOs the Hero."
+  },
+  {
+   "q": "What happens when a Hero is KO'd?",
+   "a": "Lay its piece down so game effects ignore it, then resolve the Villain's BAM! effect. It stands up at the start of its next turn."
+  },
+  {
+   "q": "Can I use another Hero's special effect?",
+   "a": "No. Special Effects only work for the Hero that owns the card. Other Heroes get only the action symbols at the bottom of that card."
+  },
+  {
+   "q": "When can I use a Location effect?",
+   "a": "Only if your Hero ends its turn on a Location with no Threat card covering its End of Turn effect. You may use one Location effect per turn."
+  },
+  {
+   "q": "Where do defeated Thugs go?",
+   "a": "Onto an empty slot of the Defeat Thugs Mission card if one is open. Otherwise the token returns to the pool."
+  }
+ ]
+}

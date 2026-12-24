@@ -1,0 +1,78 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Lost Cities: The Original Card Game rulebook",
+  "publisher": "Thames & Kosmos",
+  "year": 2018,
+  "url": "https://thamesandkosmos.com/manuals/full/691821_LC_Card_Game.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Build expedition columns of rising card values. After subtracting expedition costs, the player with the most discovery points wins the game."
+  },
+  {
+   "title": "Your turn",
+   "text": "Play one card from your hand, either into your own expedition or onto a discard pile. Then draw one card to refill your hand."
+  },
+  {
+   "title": "When the game ends",
+   "text": "The game ends when someone draws the last card from the draw pile. Expeditions are then scored. Three games are played, and the highest overall score wins."
+  }
+ ],
+ "setup": [
+  "Place the game board base game side up between the two players.",
+  "Remove the 12 purple cards from the game. They are not used in the base game.",
+  "Shuffle the remaining 60 cards and deal 8 face down to each player.",
+  "Place the rest face down next to the board as the draw pile.",
+  "Have paper or a smartphone ready to record scores."
+ ],
+ "firstTurn": [
+  "The oldest player goes first, then players alternate turns.",
+  "Each player only places cards on their own side of the board.",
+  "Each turn, play a card from your hand first, then draw a card.",
+  "To play, add the card to the end of one of your expedition columns of the same color.",
+  "A new card in a column must have a higher value than the last card you placed there.",
+  "If you do not want to or cannot play a card, discard it face up on the discard pile of its color.",
+  "Draw the top card of the draw pile or the top card of any discard pile that has cards.",
+  "You may not draw the card you just discarded. Your turn then ends."
+ ],
+ "scoring": [
+  "For each color, add up the values of your cards in that column.",
+  "Subtract 20 from that sum. This is the expedition cost. A color you did not play has no cost and scores nothing.",
+  "If you placed wager cards at the start of a column, multiply the result by 2, 3 or 4 for one, two or three wagers.",
+  "Each column with at least 8 cards earns a 20-point bonus.",
+  "The 20-point bonus is not multiplied by wager cards.",
+  "Add up the scores of all columns. Columns can score negative points."
+ ],
+ "lookup": [
+  {
+   "q": "What is an expedition?",
+   "a": "A column of cards in one color. The card values in the column must rise from card to card."
+  },
+  {
+   "q": "Where do wager cards go?",
+   "a": "At the start of a column, before any number card. You may place several on one expedition."
+  },
+  {
+   "q": "Can I add a wager card after a number card?",
+   "a": "No. Once a number card is in an expedition, you cannot add wager cards of that color."
+  },
+  {
+   "q": "Can I take back the card I just discarded?",
+   "a": "Not on that turn. You may not draw the card you have just discarded."
+  },
+  {
+   "q": "How many cards do I hold?",
+   "a": "Eight at the start. You play one and draw one each turn, so you keep eight."
+  },
+  {
+   "q": "What if I have no cards in a color?",
+   "a": "No expedition cost is charged for that color, and you earn no points for it."
+  },
+  {
+   "q": "Is the 8-card bonus multiplied by wagers?",
+   "a": "No. The 20-point bonus for a column of at least 8 cards is never multiplied."
+  }
+ ]
+}

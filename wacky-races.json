@@ -1,0 +1,82 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Wacky Races Boardgame rulebook",
+  "publisher": "CMON",
+  "year": 2023,
+  "url": "https://www.cmon.com/wp-content/uploads/2023/06/Rulebook_WackyRaces.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Be the first racer to reach the Finish Line tile. Use Movement cards to drive, and avoid the Traps Dick Dastardly leaves on the track."
+  },
+  {
+   "title": "Your turn",
+   "text": "Play at least 1 Movement card to move your racer 1 space. Play more matching cards to move further, then draw back up to 3 cards."
+  },
+  {
+   "title": "When it ends",
+   "text": "The race ends as soon as the first racer, player or Neutral, reaches the Finish Line tile. That racer wins."
+  }
+ ],
+ "setup": [
+  "Each player picks 1 racer, takes its Racer Dashboard and its 4 Special Power cards, and places the Special Power cards face up.",
+  "Place Dick Dastardly's Mean Machine on the 00 space at the back of the Starting Board. Players cannot pick Dick Dastardly.",
+  "If fewer than 6 players, add Neutral Racers from the leftover racers until there are 6 racers in the race. Neutral Racers have no Dashboard or Special Powers.",
+  "Shuffle the 64 Movement cards into one face-down deck and deal 3 to each player. Shuffle the 16 Trap cards into a face-down deck.",
+  "Build the track: shuffle the 8 blue-back First Half tiles face down, then lay them face up in a line. Place the Gas Station tile after them.",
+  "Add 1 random Special tile, shuffle the 9 orange-back Second Half tiles, and place them with the Finish Line tile at the end of the track."
+ ],
+ "firstTurn": [
+  "Starting Player plays first, then play goes clockwise.",
+  "Play at least 1 Movement card. This card moves your racer 1 space, whatever the terrain on the card is.",
+  "You may play a 2nd Movement card that matches your racer's current terrain type to move 1 more space.",
+  "You may play a 3rd Movement card, also matching your current terrain, to move 1 more space.",
+  "A terrain tile holds at most 2 racers, one on each side. If the next space is full, your racer moves on to the next free space.",
+  "You may use any Special Power at any time in your turn. Using one turns its card face down, which means it is exhausted.",
+  "At the end of your turn, draw Movement cards until you have 3 in hand. You may keep more than 3 cards.",
+  "Then Dick Dastardly moves to the next tile that matches the top card of the discard pile."
+ ],
+ "scoring": [
+  "The first racer to reach the Finish Line tile wins the race. This can be a player or a Neutral Racer.",
+  "If Dick Dastardly is alone in the lead after moving, place a face-down Trap card on his tile.",
+  "Dick Dastardly then moves back to the rear, behind the racer in last place.",
+  "A racer that triggers a Trap resolves its effect. For example, Oil moves all other racers ahead 1 space.",
+  "If Dick Dastardly cannot move, or would cross the Finish Line, he is removed from the race."
+ ],
+ "lookup": [
+  {
+   "q": "What is a Movement card?",
+   "a": "A card showing one terrain type: Desert, Forest, Prairie or Farm. Movement cards move racers and set Dick Dastardly's path."
+  },
+  {
+   "q": "Can I use a card that does not match my terrain?",
+   "a": "Only your first card. The 2nd and 3rd cards must match the terrain type your racer is currently on."
+  },
+  {
+   "q": "What does Dick Dastardly do when he moves?",
+   "a": "He moves to the next tile matching the top card of the discard pile, ignoring Trap tiles already marked. He never takes a space and skips the Gas Station."
+  },
+  {
+   "q": "What are Neutral Racers?",
+   "a": "Non-player racers that fill the race to 6. At the end of each round they move 1 space, then move again based on revealed Movement cards."
+  },
+  {
+   "q": "What is the Neutral Racers rule in a 2-player game?",
+   "a": "After revealing the third card for the Neutral Racers, move Dick Dastardly using his normal movement rules."
+  },
+  {
+   "q": "What does the Broken Bridge Trap do?",
+   "a": "The racer who triggers it can play only 1 Movement card on their next turn."
+  },
+  {
+   "q": "What does the Mud Pool Trap do?",
+   "a": "The racer who triggers it does not refill their hand to 3 cards at the end of that turn."
+  },
+  {
+   "q": "How do I get a random terrain type?",
+   "a": "Look at the top card of the Movement deck. Its terrain type is the random result, then place that card on the discard pile."
+  }
+ ]
+}

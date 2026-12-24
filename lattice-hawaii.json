@@ -1,0 +1,74 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Latice how-to-play rules (2019)",
+  "publisher": "Adacio",
+  "year": 2019,
+  "url": "https://officialgamerules.org/wp-content/uploads/2025/02/Lattice_Hawaii_Rulebook_Opt.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Be the first player with no tiles left in your pool (face-down stock) or rack (your hand of five). Tiles match by color or shape."
+  },
+  {
+   "title": "Your turn",
+   "text": "Your first move is free. Each extra move costs stones: one sunstone or two halfstones. Refill your rack to five tiles at the end."
+  },
+  {
+   "title": "When the game ends",
+   "text": "A player wins by emptying pool and rack. If all players are forced to pass, the fewest remaining tiles wins. Equal counts tie."
+  }
+ ],
+ "setup": [
+  "Shuffle all color tiles and wind tiles together, face down.",
+  "Divide them evenly into one face-down pool for each player.",
+  "Each player draws five tiles from their pool onto their rack.",
+  "Place the board in the middle and keep sunstones and halfstones (stones) beside it as a supply.",
+  "Pick the youngest player to go first."
+ ],
+ "firstTurn": [
+  "The youngest player places one tile from their rack on the center (moon) square.",
+  "Your first move is free. Choose one: play a color tile, play a wind tile, exchange tiles, or pass.",
+  "A color tile goes next to an existing tile. Each touching side must match by color or shape.",
+  "Each color tile you play counts as one move.",
+  "To play a wind tile, shift one placed tile up, down, left, or right to an open square. Discard the wind tile, then take one free extra move.",
+  "To exchange, remove tiles from your rack, draw the same number from your pool, then shuffle the removed tiles back into your pool. This counts as one move.",
+  "After your free move, spend 1 sunstone or 2 halfstones to buy each extra move.",
+  "Your turn ends when you have no moves left, have played all five rack tiles, or choose to stop. Then refill your rack to five."
+ ],
+ "scoring": [
+  "You earn stones by placing a tile that matches more than one tile already on the board.",
+  "Playing a tile on a sun square earns one sunstone, in addition to other stones.",
+  "Stones from shifting a tile with a wind tile do not count, even on a sun square.",
+  "Keep at most three sunstones at the end of your turn; discard any extra. Halfstones have no limit.",
+  "With fewer than five tiles on your rack, you may take a wind tile from the shared discard pile. This does not count as a move.",
+  "Taking a wind tile costs three sunstones in a 2-3 player game, or two sunstones in a 4 player game. Halfstones cannot be used."
+ ],
+ "lookup": [
+  {
+   "q": "Can I play more than one move in a turn?",
+   "a": "Yes. After your free first move, spend 1 sunstone or 2 halfstones per extra move, until you run out of stones or rack tiles."
+  },
+  {
+   "q": "What if I cannot play a tile?",
+   "a": "You may exchange tiles instead, or pass. If you cannot play a tile or make an exchange, you must pass."
+  },
+  {
+   "q": "Does a wind tile shift onto a sun square give a sunstone?",
+   "a": "No. Using a wind tile to shift a tile onto a sun square does not count as a sun square play."
+  },
+  {
+   "q": "What can I do with the free extra move from a wind tile?",
+   "a": "Play a color tile, do an exchange, or play another wind tile from your rack. It costs no stones."
+  },
+  {
+   "q": "How many games win a match?",
+   "a": "In a normal match, the first player to win 2 games wins. In a championship match, 3 wins are needed. Ties do not count."
+  },
+  {
+   "q": "Can a wind tile shift detach a tile?",
+   "a": "Yes. A tile moved with a wind tile may be shifted away and detached from other tiles on the board."
+  }
+ ]
+}

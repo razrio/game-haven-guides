@@ -1,0 +1,79 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Bears vs. Babies Core Instructions",
+    "publisher": "Exploding Kittens",
+    "year": 2021,
+    "url": "https://cdn.shopify.com/s/files/1/0345/9180/1483/files/BVB-CORE_Instructions_05JAN2023_Web.pdf"
+  },
+  "gist": [
+    {
+      "title": "Goal",
+      "text": "Build Monsters strong enough to eat the Babies when they attack. The player who eats the most Babies wins."
+    },
+    {
+      "title": "Your turn",
+      "text": "Take actions: each action is drawing one card or playing one card, in any mix. Or skip actions to Provoke or Dumpster Dive."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends when the last card is drawn. Each player then gets one final turn. Most points from eaten Babies wins."
+    }
+  ],
+  "setup": [
+    "Unfold the playmat in the middle of the table.",
+    "Shuffle all the cards well. Deal one Bear Head to each player and shuffle any extra Bear Heads back into the deck.",
+    "Deal four more cards to each player so every hand has five cards.",
+    "If a dealt card is a Baby card, place it face down on the playmat's matching color block and draw a replacement.",
+    "Split the rest of the deck into three face-down Draw Piles on the playmat.",
+    "Pick a player to go first. Play then goes clockwise."
+  ],
+  "firstTurn": [
+    "Actions per turn: 4 with 2 players, 3 with 3 players, and 2 with 4 or more players.",
+    "Play up to two cards to build Monsters. Every Monster must start with a Head card; add strength with body parts.",
+    "You don't need to finish one Monster before starting another.",
+    "Each Monster's head has an oval icon showing its type: Land, Sea, or Sky. Monsters of the same type fight together and add their strength.",
+    "If you can't play, draw a card instead. Drawing a Baby card means placing it face down in the matching Baby Army. That counts as one action.",
+    "Provoke: take no actions, say \"PROVOKE!\", pick one Baby Army, turn it over, and add up its strength.",
+    "A provoked Baby Army attacks all Monster Armies of that type on the table, including your own.",
+    "Dumpster Dive: take no actions and take any one card from the Discard Pile."
+  ],
+  "scoring": [
+    "The strongest Monster Army that beats the Baby Army wins the battle and collects those Babies as points.",
+    "If no player can beat the Baby Army, the Babies win and go to the Discard Pile.",
+    "If Monsters and Babies tie, the Monsters win.",
+    "After a battle, all Monsters that fought are discarded, whoever won.",
+    "Points are the numbers on the Baby cards you have eaten. The most points wins.",
+    "When a player draws the last card, they finish their turn, then every player gets one final turn."
+  ],
+  "lookup": [
+    {
+      "q": "How many cards are in the game?",
+      "a": "107 cards in total."
+    },
+    {
+      "q": "What if a Draw Pile runs out?",
+      "a": "Don't replace it. Keep playing with the Draw Piles that remain."
+    },
+    {
+      "q": "Is there a limit on how many cards I can hold?",
+      "a": "No. There is no maximum or minimum hand size."
+    },
+    {
+      "q": "Do I need to finish a Monster before starting another?",
+      "a": "No. You can start building another Monster at any time."
+    },
+    {
+      "q": "Can I provoke a Baby Army if I have no Monsters of that type?",
+      "a": "Yes. Provoking is a good way to hurt your opponents."
+    },
+    {
+      "q": "What happens on a tie between Monsters and Babies?",
+      "a": "The Monsters win."
+    },
+    {
+      "q": "Must I use all my actions on my final turn?",
+      "a": "No. You don't have to take all your actions on your final turn."
+    }
+  ]
+}

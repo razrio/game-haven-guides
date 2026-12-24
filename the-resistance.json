@@ -1,0 +1,75 @@
+{
+ "checked": false,
+ "source": {
+  "title": "The Resistance Rulebook",
+  "publisher": "Indie Boards & Cards",
+  "year": null,
+  "url": "https://cdn.shopify.com/s/files/1/1633/7907/files/the-resistance-rulebook.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal",
+   "text": "Resistance members win by completing three successful Missions. Spies win by failing three Missions, or by getting five Mission Team votes rejected."
+  },
+  {
+   "title": "Your turn",
+   "text": "Each round, the Leader picks a Mission Team. Everyone votes to approve or reject it. Team members then secretly play a Success or Fail card."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends right after three Missions succeed or three fail. Your Character card is never shown to anyone, and its art is not discussed."
+  }
+ ],
+ "setup": [
+  "Place the score tableau in the center. Put the score markers, Team cards and Mission cards beside it.",
+  "Put the Round marker on the first Mission space. Give each player a set of two Vote cards, one Approve and one Reject.",
+  "Randomly choose a Leader, who takes the Leader card.",
+  "Players 5 to 10 get 3, 4, 4, 5, 6, 6 Resistance and 2, 2, 3, 3, 3, 4 Spies. Shuffle the Character cards for that count and deal one face down to each player.",
+  "Each player secretly looks at their role on their Character card. Nobody may reveal it.",
+  "The Leader runs the Spies Reveal script so the Spies see each other. Everyone closes their eyes, the Spies look around, then everyone opens their eyes."
+ ],
+ "firstTurn": [
+  "Team sizes for Missions 1 to 5. 5 players: 2, 3, 2, 3, 3. 6: 2, 3, 4, 3, 4. 7: 2, 3, 3, 4, 4. 8 to 10: 3, 4, 4, 5, 5.",
+  "The Leader gives one Team card to each chosen player. A player may get only one Team card, and the Leader may include himself.",
+  "Team vote: everyone secretly picks an Approve or Reject card, including the Leader. The Leader asks for all cards to be revealed.",
+  "The team is approved if most votes are Approve. A tied vote is a rejection. If rejected, the Leader passes clockwise and the team is chosen again.",
+  "Mission: each team member secretly picks a Success or Fail card and plays it face down. The Leader collects and shuffles the played cards before revealing them.",
+  "The Mission succeeds only if every card revealed is Success. One Fail card makes it fail.",
+  "Resistance Operatives must play Success. Spies may play either Success or Fail.",
+  "After the Mission, move the Round marker. Mark it with a blue marker for success or a red marker for failure, then the Leader passes clockwise."
+ ],
+ "scoring": [
+  "Resistance wins as soon as three Missions have succeeded.",
+  "Spies win as soon as three Missions have failed.",
+  "Spies also win if five Mission Team votes are rejected for the same Mission.",
+  "In games of 7 or more players, the 4th Mission needs at least two Fail cards to fail.",
+  "Blue marker means the Mission succeeded. Red marker means it failed. Place each one on its Mission space.",
+  "The game ends immediately after the third success or the third failure. Remaining Missions are not played."
+ ],
+ "lookup": [
+  {
+   "q": "Can players say anything during the game?",
+   "a": "Yes. Players may say anything at any time. Discussion, deception, intuition and logic are all part of the game."
+  },
+  {
+   "q": "Can I show my Character card?",
+   "a": "No. It may not be revealed at any point in the game, and its art is not discussed."
+  },
+  {
+   "q": "What happens on a tied team vote?",
+   "a": "A tied vote is a rejection. The Leader passes clockwise and the team is chosen again."
+  },
+  {
+   "q": "Can a Spy play a Success card?",
+   "a": "Yes. Spies may play either Success or Fail. Resistance Operatives must play Success."
+  },
+  {
+   "q": "Who is the Leader after a vote?",
+   "a": "The Leader passes clockwise after a rejected team vote, and again after each completed Mission."
+  },
+  {
+   "q": "Are the Mission cards shuffled?",
+   "a": "Yes. The Leader collects and shuffles the played cards before revealing. The rulebook suggests two different players do the shuffling."
+  }
+ ]
+}

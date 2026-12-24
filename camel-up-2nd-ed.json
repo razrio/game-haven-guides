@@ -1,0 +1,79 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Camel Up (2nd Edition) Rules, English",
+  "publisher": "Lookout Games",
+  "year": 2024,
+  "url": "https://lookout-spiele.de/upload/en_camelup.html_CamelUp_PZE30070_Rules_EN_WEB_240305.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal",
+   "text": "Bet on racing camels and collect the most Egyptian Pounds (EP) by the end of the game. Camels carry each other, so timing matters."
+  },
+  {
+   "title": "Your turn",
+   "text": "Take one of four actions: take a betting ticket, use the pyramid to move a camel, place or move your spectator tile, or bet on the overall winner or loser."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends when any camel crosses the finish line. Then the final scoring happens, and the player with the most EP wins."
+  }
+ ],
+ "setup": [
+  "Sort the 20 betting tickets by color, four per color, and stack each color on its matching tent on the board.",
+  "Stack the 5 pyramid tickets on their space on the board.",
+  "Put the Egyptian Pound coins beside the board as the bank. Give each player 3 EP.",
+  "Give each player the 5 finish cards and the spectator tile of one character. Return spare cards and tiles to the box.",
+  "Roll the 5 racing dice together once. Place each racing camel on the space its die shows. Stack camels that share a space, facing clockwise.",
+  "Put the 5 racing dice and the grey die into the pyramid and place it on its space. Give the starting player marker to the youngest player."
+ ],
+ "firstTurn": [
+  "Betting ticket: take the top ticket from any stack and place it in front of you. You now back that camel to lead the leg.",
+  "Pyramid: take the top pyramid ticket, shake the pyramid, and press its button once to reveal one die.",
+  "Move the camel that matches the die forward by the number shown, 1, 2 or 3 spaces. Then place the die in an empty dice tent in the center.",
+  "A moving camel carries every camel on top of it. If it lands on another camel unit, it jumps on top of that unit.",
+  "Spectator tile: place it on an empty space that is not space 1 and not next to another tile. Choose cheering or booing side up.",
+  "Spectator tile effect: a camel that stops on a tile pays its owner 1 EP from the bank. Then it moves 1 more space: forward for cheering, back for booing.",
+  "Finish card bet: take one finish card, place it face down on the overall winner or overall loser space, and leave it there.",
+  "Crazy camels (black and white) move counterclockwise when the grey die is revealed. They are ignored for ranking."
+ ],
+ "scoring": [
+  "The leg ends when the last pyramid ticket is taken. That player first reveals a die and moves the camel, then leg scoring happens.",
+  "The leading camel is the one farthest along the track. If camels are stacked, the top camel leads. Crazy camels are ignored.",
+  "For each betting ticket on the leading camel, gain the big printed number. For each ticket on the second camel, gain 1 EP.",
+  "For each betting ticket on any other camel, lose 1 EP. For each pyramid ticket you hold, gain 1 EP.",
+  "At game end, the winner's bet deck is turned face up, first placed card on top. The first card showing the winner pays 8 EP, then 5, 3, 2, and 1 EP for the rest.",
+  "Cards showing any other camel cost their owner 1 EP. The loser's deck is scored the same way. The most EP wins, and ties share the win."
+ ],
+ "lookup": [
+  {
+   "q": "How many betting tickets can I collect?",
+   "a": "There is no limit. You may collect several tickets of the same color during a leg."
+  },
+  {
+   "q": "Can I end up below 0 EP?",
+   "a": "No. If you cannot pay a lost bet, you pay only what you have. No player can drop below 0 EP."
+  },
+  {
+   "q": "Can I exchange money?",
+   "a": "Yes, at any time you may swap money one-to-one with the bank, for example five 1-EP coins for one 5-EP coin."
+  },
+  {
+   "q": "Can I move my spectator tile?",
+   "a": "Yes. Instead of placing a new tile, you may use your action to move your tile already on the board, following the same placement rules."
+  },
+  {
+   "q": "Can I change a finish card I placed?",
+   "a": "No. Once placed, a finish card stays where it is, even if you later realize you backed the wrong camel."
+  },
+  {
+   "q": "Where do revealed dice go?",
+   "a": "Into an empty dice tent in the center of the track. All dice return to the pyramid at the end of each leg."
+  },
+  {
+   "q": "How does the 6+ player variant work?",
+   "a": "Each player gets a partnership card. Your 5th action can swap cards with an available player to become betting partners for the leg. At leg end, you may copy one ticket reward from your partner."
+  }
+ ]
+}

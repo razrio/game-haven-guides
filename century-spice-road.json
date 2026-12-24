@@ -1,0 +1,79 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Century: Spice Road rules",
+  "publisher": "Plan B Games (distributed by Asmodee)",
+  "year": 2024,
+  "url": "https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2024/09/EN-Century-Spice-Road-Rules_2024_compressed.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Trade spice cubes and buy Merchant cards to claim Point cards. The player with the most points at the end of the game wins."
+  },
+  {
+   "title": "Your turn",
+   "text": "Take exactly one action: Play a card, Acquire a Merchant card, Rest to take back your played cards, or Claim a Point card."
+  },
+  {
+   "title": "When the game ends",
+   "text": "The game ends after the round in which a player takes their 5th Point card, or 6th in a 2-3 player game. Then all points are counted."
+  }
+ ],
+ "setup": [
+  "Shuffle the Point cards into a deck. Draw 5 and place them face up in a row to the left of the deck.",
+  "Place gold coins (twice the number of players) above the leftmost Point card, and silver coins (twice the number of players) above the second Point card.",
+  "Each player takes one 'Create 2' and one 'Upgrade 2' starting card, from the cards with a purple border. Return the other starting cards to the box.",
+  "Shuffle the other Merchant cards into a deck. Draw 6 and place them face up in a row to the left of the deck.",
+  "Sort the spice cubes by color into bowls. Keep the order yellow (Turmeric), red (Saffron), green (Cardamom), brown (Cinnamon).",
+  "Deal one Caravan card to each player. Add yellow cubes to your caravan: 3 for 1st player, 4 for 2nd and 3rd, and 3 yellow plus 1 red for 4th and 5th."
+ ],
+ "firstTurn": [
+  "Each round, every player takes one turn, starting with the first player and going clockwise.",
+  "On your turn, take only one action: Play, Acquire, Rest or Claim.",
+  "Play: place a card from your hand face up in front of you and apply its effect. A Spice card takes the cubes shown from the bowls.",
+  "Upgrade 2 card: you may upgrade one cube one level, then upgrade a cube one level again. Upgrading is optional.",
+  "Trade card: return the cubes above the arrow to the bowls, then take the cubes below it. You may trade again while you have cubes.",
+  "Acquire: place one cube from your caravan on each Merchant card to the left of the card you want. The leftmost card is free.",
+  "Rest: take all cards you played face up back into your hand.",
+  "Claim: if your caravan has all the cubes shown on a Point card, return them to the bowls and take the card face down."
+ ],
+ "scoring": [
+  "The game ends after the round in which a player takes their 5th Point card, or 6th in a 2-3 player game.",
+  "Count the points printed on your Point cards.",
+  "Each gold coin you hold is worth 3 points.",
+  "Each silver coin you hold is worth 1 point.",
+  "Each non-yellow cube left on your caravan is worth 1 point. Yellow cubes score nothing.",
+  "The player with the most points wins. If tied, the last player to take a turn wins."
+ ],
+ "lookup": [
+  {
+   "q": "How many cubes can my caravan hold?",
+   "a": "Up to 10. At the end of your turn, return extra cubes of your choice to the bowls until you are at 10."
+  },
+  {
+   "q": "Do I pay for the leftmost Merchant card?",
+   "a": "No. The leftmost card is free, so no cubes are placed on it when you acquire it."
+  },
+  {
+   "q": "Where do cubes on an acquired card go?",
+   "a": "When you take the card into your hand, any cubes on it are placed on your caravan."
+  },
+  {
+   "q": "How is the Merchant row refilled?",
+   "a": "After a card is acquired, slide the cards left and draw a card from the deck to fill the empty slot at the right."
+  },
+  {
+   "q": "Where do I get gold and silver coins?",
+   "a": "When you claim the leftmost or second leftmost Point card, take the gold or silver coin above it."
+  },
+  {
+   "q": "What if the cubes run out?",
+   "a": "The supply is not limited. Use a substitute, such as candies, to track extra cubes of that color."
+  },
+  {
+   "q": "Can I play a card and then Rest in one turn?",
+   "a": "No. Each turn you take only one action: Play, Acquire, Rest or Claim."
+  }
+ ]
+}

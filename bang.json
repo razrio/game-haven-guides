@@ -1,0 +1,74 @@
+{
+ "checked": false,
+ "source": {
+  "title": "BANG! rules (English)",
+  "publisher": "dV Giochi",
+  "year": null,
+  "url": "https://www.dvgiochi.com/giochi/bang/download/Bang_rules_ENG.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Each role has its own goal. The Sheriff wins by eliminating all Outlaws and the Renegade. Outlaws win by killing the Sheriff. The Renegade wins by being last in play."
+  },
+  {
+   "title": "Your turn",
+   "text": "Draw two cards, play any number of cards, then discard extra cards. Your hand limit equals your bullets, which are your life points."
+  },
+  {
+   "title": "When the game ends",
+   "text": "The game ends when the Sheriff is killed, or when all Outlaws and the Renegade are killed. Winners depend on which of these happens."
+  }
+ ],
+ "setup": [
+  "Each player takes a playing board to hold their role, character, weapon and bullets.",
+  "Role cards by player count: 4 players use 1 Sheriff, 1 Renegade, 2 Outlaws. Add 1 Deputy at 5 players.",
+  "At 6 players use 3 Outlaws and 1 Deputy. At 7 players use 3 Outlaws and 2 Deputies.",
+  "Shuffle the role cards and deal one face down to each player. The Sheriff turns his card face up.",
+  "Shuffle the characters and deal one face up to each player. Each player reads their character's name and ability aloud.",
+  "Each player takes bullets equal to their character's bullet count. The Sheriff gets one extra bullet."
+ ],
+ "firstTurn": [
+  "The Sheriff goes first. Turns pass clockwise.",
+  "Phase 1: draw the top two cards from the draw pile. If it is empty, shuffle the discard pile to make a new one.",
+  "Phase 2: play any number of cards to help yourself or hurt others. You are not forced to play any.",
+  "You may play only one BANG! card per turn. You may have only one copy of any card in play, by name.",
+  "You may have only one weapon in play. A new weapon replaces the one you had.",
+  "Your Colt .45 reaches only the players next to you. A bigger weapon lets you reach farther.",
+  "A BANG! hit: the target may play Missed! to cancel it. If not, the target loses one bullet.",
+  "Phase 3: discard cards above your hand limit. Then the next player goes."
+ ],
+ "scoring": [
+  "Sheriff killed: if the Renegade is the only one alive, the Renegade wins. Otherwise the Outlaws win.",
+  "All Outlaws and the Renegade killed: the Sheriff and his Deputies win.",
+  "Any player who eliminates an Outlaw draws 3 cards as a reward, even an Outlaw.",
+  "If the Sheriff eliminates a Deputy, the Sheriff discards all cards in hand and in play.",
+  "When you are eliminated, reveal your role card and discard all cards in hand and in play."
+ ],
+ "lookup": [
+  {
+   "q": "Can I play Missed! when it is not my turn?",
+   "a": "Yes. If you are hit by a BANG!, you may play Missed! immediately, even though it is not your turn."
+  },
+  {
+   "q": "Can a Beer save me when it is not my turn?",
+   "a": "Only if the hit is lethal, taking your last life point. Being simply hit does not allow an out-of-turn Beer."
+  },
+  {
+   "q": "Can I use a Beer to help another player?",
+   "a": "No. The Beer cannot be used to help other players, only yourself."
+  },
+  {
+   "q": "Does a Beer give life with only two players left?",
+   "a": "No. Beer has no effect when only two players remain, so you gain no life point."
+  },
+  {
+   "q": "Can I play more than one BANG! card in a turn?",
+   "a": "Only with a Volcanic in play, which lets you play any number of BANG! cards, limited to distance 1."
+  },
+  {
+   "q": "Does a Mustang change my distance to other players?",
+   "a": "Yes. Other players' distance to you increases by 1, but you still see them at normal distance."
+  }
+ ]
+}

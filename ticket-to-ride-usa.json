@@ -1,0 +1,78 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Ticket to Ride Rulebook (2025 edition)",
+  "publisher": "Days of Wonder",
+  "year": 2025,
+  "url": "https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2025/07/7201N_TICKET2RIDEV2_RULES_EN_20250425_WEB.pdf"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Score the most points by claiming train routes between cities, completing your secret destination tickets, and building the longest continuous path of your trains."
+  },
+  {
+   "title": "Your turn",
+   "text": "Do exactly one action: draw train cards, claim one route, or draw destination tickets. Then play passes clockwise to the next player."
+  },
+  {
+   "title": "When the game ends",
+   "text": "The game ends when a player has 2 or fewer trains left at the end of their turn. Everyone gets one final turn, then final scores are counted."
+  }
+ ],
+ "setup": [
+  "Place the board in the middle of the table. Each player takes 45 trains and a scoring marker, and puts the marker on the 0 space of the track around the board.",
+  "Shuffle the train cards and deal 4 to each player. Turn 5 cards face up next to the board to form the card row.",
+  "If 3 or more of the 5 face-up cards are locomotives, discard all 5 and turn 5 new ones face up.",
+  "Place the longest path bonus card face up next to the board.",
+  "Shuffle the destination tickets and deal 4 to each player. Each player keeps at least 2 of them, and returned tickets go to the bottom of the ticket deck."
+ ],
+ "firstTurn": [
+  "Choose the first player by any method. Play then goes clockwise.",
+  "Draw train cards: take 2 cards, from the face-up row or from the top of the deck (a blind draw).",
+  "After taking a face-up card, replace it at once with the top card of the deck.",
+  "A locomotive is a wild card that counts as any color. If you take a face-up locomotive, it must be your first card, and you cannot draw a second card.",
+  "Claim a route: play train cards matching the route's color and length, one card per space.",
+  "A gray route can be claimed with any single color of cards.",
+  "Place one of your trains on each space of the route you claimed, then discard the cards.",
+  "Draw destination tickets: draw 3, keep at least 1 of them, and return the rest to the bottom of the deck."
+ ],
+ "scoring": [
+  "Each claimed route scores points on the scoring track. The points depend on the route length, shown on the scoring table on the board.",
+  "Each destination ticket you completed adds its points. Each ticket you did not complete subtracts its points.",
+  "A destination ticket is completed when your trains form a continuous path linking both of its cities.",
+  "The player with the longest continuous path of their own trains gets the longest path card and 10 bonus points.",
+  "If players tie for the longest path, all of them get the 10 points.",
+  "The player with the most points wins. If tied, the player who completed the most tickets wins."
+ ],
+ "lookup": [
+  {
+   "q": "Can I claim a route that is already claimed?",
+   "a": "No. Once a route is claimed, no player can claim it. Double routes between the same two cities can each be claimed once by a player."
+  },
+  {
+   "q": "How many players can claim a double route?",
+   "a": "In a 2 or 3 player game, only one route of a double pair can be claimed. The second route is then closed for everyone."
+  },
+  {
+   "q": "What if the train deck runs out?",
+   "a": "Shuffle all discarded train cards into a new deck. If there are no cards left to draw and no discard pile, you cannot draw cards that turn."
+  },
+  {
+   "q": "How many cards can I hold?",
+   "a": "You may hold any number of train cards and any number of tickets at any time."
+  },
+  {
+   "q": "Can I discard tickets I already had?",
+   "a": "No. When you draw destination tickets, you can only return tickets you just drew, and you must keep at least one of them."
+  },
+  {
+   "q": "Can a path pass through the same city twice?",
+   "a": "Yes. A continuous path may include loops and pass through a city several times, but no single train may be counted twice in one path."
+  },
+  {
+   "q": "Which trains count toward the longest path?",
+   "a": "Only continuous lines of trains of the same color are counted when comparing path lengths."
+  }
+ ]
+}

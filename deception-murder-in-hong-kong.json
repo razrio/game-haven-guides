@@ -1,0 +1,77 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Deception: Murder in Hong Kong rules (English)",
+  "publisher": "Jolly Thinkers",
+  "year": null,
+  "url": "https://cdn.shopify.com/s/files/1/0669/3961/7510/files/deception_rulebook_english.pdf?v=1699426602"
+ },
+ "gist": [
+  {
+   "title": "Goal of the game",
+   "text": "Investigators must correctly name both the Key Evidence and the Means of Murder before the game ends. The Murderer, hidden among the players, tries to avoid being caught."
+  },
+  {
+   "title": "Your turn",
+   "text": "Investigators talk about the evidence and give a short presentation of their opinion. Anyone may try to solve the crime once during the game."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends when someone correctly solves the crime, or after the last player's third and final presentation. Then the winners are announced."
+  }
+ ],
+ "setup": [
+  "Return the Event tiles to the box. They are only used as an optional variant.",
+  "Deal 4 Clue cards and 4 Means cards to each player. Each player shows their 8 cards face up in front of them.",
+  "Each player gets a Role card, face down. Only the player with the Forensic Scientist card reveals it. That player is the game master and uses Scene tiles, not their cards.",
+  "Give each player except the Forensic Scientist one Badge token.",
+  "For 4 to 5 players use 1 Murderer, 1 Forensic Scientist and investigators. For 6 to 12 players you may add an Accomplice and a Witness."
+ ],
+ "firstTurn": [
+  "Murderer's secret choice: the Forensic Scientist says everyone close their eyes. The Murderer then points to one Clue card and one Means card, which become the Key Evidence and Means of Murder.",
+  "Forensic Scientist shuffles the remaining Scene tiles face down to make a deck. They set aside the Location of Crime and Cause of Death tiles.",
+  "Round 1: draw 4 Scene tiles and show them with the set-aside tiles in front of you. Place one Bullet marker on each of the six items shown on the tiles.",
+  "Presentation: starting to the left of the Forensic Scientist, each player states their opinion for about 30 seconds. Nobody may interrupt, except to try to solve the crime.",
+  "Round 2: draw one Scene tile and place it in place of a used tile, except the Location and Cause of Death tiles. Move the removed tile's marker to an item on the new tile.",
+  "Repeat each presentation after rounds 2 and 3. Round 3 uses the same steps as round 2.",
+  "Forensic Scientist may only give clues by placing the Bullet markers and answering yes or no. No words, gestures or looks.",
+  "Any player except the Forensic Scientist may try to solve the crime once, at any time during the game."
+ ],
+ "scoring": [
+  "The game ends right away when an investigator correctly names both the Key Evidence and the Means of Murder.",
+  "If the investigators solve it, the Forensic Scientist and investigators (and the Witness, if in play) win.",
+  "If nobody solves it by the last player's third presentation, the Murderer and any Accomplice win.",
+  "A wrong attempt gives the Forensic Scientist's No answer only. The player gives up their Badge token and can no longer try to solve the crime.",
+  "With a Witness in play, after a correct solve the Murderer may choose one player to be killed. If the Witness is chosen, the Murderer and Accomplice escape and win."
+ ],
+ "lookup": [
+  {
+   "q": "What is a Badge token?",
+   "a": "Each investigator starts with one. Giving it up means you have used your one attempt to solve the crime, but you still take part in the presentations."
+  },
+  {
+   "q": "Can the Forensic Scientist give hints in words?",
+   "a": "No. The Forensic Scientist may only convey information through the placement of Bullet markers and yes or no answers. They must not hint with words, gestures or eyes."
+  },
+  {
+   "q": "When can players talk freely?",
+   "a": "During the Evidence Collection phases, players may speak freely and ask each other questions. Answering is optional."
+  },
+  {
+   "q": "Can I interrupt another player's presentation?",
+   "a": "No. Players may not interrupt presentations, except to make an attempt to solve the crime."
+  },
+  {
+   "q": "What is the easier or harder setup?",
+   "a": "To make it easier, deal 3 Means cards and 3 Clue cards to each player. To make it harder, deal 5 of each."
+  },
+  {
+   "q": "How do the Event tiles work?",
+   "a": "Shuffle the Event tiles into the Scene tile deck after the first round. An event may occur in round 2 or 3. Read the text aloud and follow it when drawn."
+  },
+  {
+   "q": "What happens to the Murderer if nobody solves it?",
+   "a": "The Murderer and any Accomplice win. The game still ends after the last player's third and final presentation."
+  }
+ ]
+}
