@@ -1,0 +1,75 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Wizard Rules (Revised 8/2023)",
+    "publisher": "U.S. Games Systems, Inc.",
+    "year": 2023,
+    "url": "https://www.usgamesinc.com/files/attachments/850/2025_Wizard%20rules.pdf"
+  },
+  "gist": [
+    {
+      "title": "Your goal",
+      "text": "Each hand, predict the exact number of tricks you will win. Correct predictions score points, and the player with the most points wins."
+    },
+    {
+      "title": "Your turn",
+      "text": "Play one card when it is your turn, clockwise. You must follow the suit led if you can. A Wizard or Jester can be played at any time."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends after the last hand, when all cards have been dealt. Three players play 20 hands, four play 15, five play 12, six play 10."
+    }
+  ],
+  "setup": [
+    "Use the 60-card deck: 52 normal cards plus four Wizards and four Jesters.",
+    "To pick the first dealer, deal one card to each player. The highest card deals.",
+    "Deal one card to each player on the first hand, two on the second, three on the third, and so on.",
+    "Turn up the next card after dealing to set the trump suit. A Jester means no trump for that hand. If a Wizard is turned up, the dealer picks any suit as trump.",
+    "The deal passes to the left after each hand, and the new dealer shuffles all 60 cards.",
+    "Use a scorepad to record bids and points."
+  ],
+  "firstTurn": [
+    "Starting left of the dealer, each player in turn states how many tricks they will take. On the first hand, bid zero or one.",
+    "The total of all bids may or may not equal the number of tricks available.",
+    "The player to the left of the dealer leads first and may lead any card.",
+    "Play continues clockwise. Follow the suit led if you can.",
+    "If you cannot follow suit, you may play any other suit, including trump.",
+    "A Wizard or Jester can be played at any time, even when you hold a card of the suit led.",
+    "The winner of each trick leads the next one.",
+    "Keep the tricks you win in plain view so others can see them."
+  ],
+  "scoring": [
+    "You must make your exact bid to score. Taking too many or too few tricks loses points.",
+    "Making your bid earns a 20-point bonus, plus 10 points for each trick you bid.",
+    "Missing your bid loses 10 points for each trick you are over or under.",
+    "Bidding zero and taking no tricks counts as making your bid.",
+    "Example: bid one trick and win one trick to score 30 points.",
+    "Optional Canadian rule: the dealer, if leading the scorepad with no tie, cannot bid to make the total bids equal the tricks available, unless the bid is zero."
+  ],
+  "lookup": [
+    {
+      "q": "How is a trick won?",
+      "a": "By the first Wizard played. If no Wizard is played, by the highest trump. If no trump is played, by the highest card of the suit led."
+    },
+    {
+      "q": "What is trump?",
+      "a": "The suit of the card turned up after the deal. If a Jester is turned up, there is no trump for that hand. The last hand of the game has no trump."
+    },
+    {
+      "q": "What happens if a Jester is led?",
+      "a": "It is a null card, and the next card played sets the suit. Jesters always lose, except when only Jesters are played. Then the first Jester played wins the trick."
+    },
+    {
+      "q": "What happens if a Wizard is led?",
+      "a": "It wins the trick right away. The other players may then play any card, including another Wizard."
+    },
+    {
+      "q": "How many hands are played?",
+      "a": "The game continues until all cards are dealt: 20 hands for three players, 15 for four, 12 for five, and 10 for six."
+    },
+    {
+      "q": "How do the hidden and delayed bids work?",
+      "a": "Hidden bid: all players reveal their bids at the same time. Delayed reveal bid: bids stay secret until the hand is finished, then are revealed."
+    }
+  ]
+}

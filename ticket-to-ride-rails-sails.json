@@ -1,0 +1,75 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Ticket to Ride: Rails & Sails World Map Rules",
+    "publisher": "Days of Wonder",
+    "year": 2018,
+    "url": "https://cdn.svc.asmodee.net/staging-daysofwonder/uploads/2024/07/720026-T2RRS-Rules-World-EN.pdf"
+  },
+  "gist": [
+    {
+      "title": "Goal",
+      "text": "Gain the most points by claiming routes between cities, completing your ticket routes, and building harbors in port cities."
+    },
+    {
+      "title": "Your turn",
+      "text": "Take exactly one of five actions: take Travel cards, claim a route, draw tickets, build a harbor, or exchange pieces."
+    },
+    {
+      "title": "When it ends",
+      "text": "When one player has 6 or fewer plastic pieces in supply, each player gets two more turns. Then final scoring happens."
+    }
+  ],
+  "setup": [
+    "Place the game board in the center. Shuffle the Train and Ship cards into two separate decks.",
+    "Deal each player 3 Train cards and 7 Ship cards. Flip 3 cards from each deck face up beside the board.",
+    "Deal each player 5 tickets. Each player must keep at least 3 of them; any not kept go to the bottom of the deck.",
+    "Each player picks 60 pieces from their color: any mix of trains and ships that adds up to 60, such as 25 trains and 35 ships. Reveal choices together.",
+    "If anyone is new to this map, everyone starts with 20 trains and 40 ships.",
+    "Each player gets 3 harbors."
+  ],
+  "firstTurn": [
+    "Take Travel cards: take up to two cards, from the six face-up cards or from the top of a deck.",
+    "A face-up Wild card taken this way is your only card that turn. Replace any face-up card you take right away.",
+    "Claim a route: play Travel cards that match the route's color and number of spaces, then place one of your pieces on each space.",
+    "A Gray route can use any single color of cards of the right type. A Pair route needs two Train cards of the same color for each space.",
+    "You may claim only one route per turn, and it does not need to connect to your other routes.",
+    "Draw tickets: draw 4 from the top of the Ticket deck and keep at least 1. Undrawn or unkept tickets go to the bottom of the deck.",
+    "Build a harbor: play two Train cards and two Ship cards of the same color, all with a harbor symbol, in a port city you have a claimed route into.",
+    "Exchange pieces: swap pieces in your supply for your own pieces in the box, one for one. You lose 1 point per piece exchanged."
+  ],
+  "scoring": [
+    "Each completed ticket adds its point value. Each ticket you did not complete subtracts its point value.",
+    "Tour tickets: complete them in exact order for the higher value. Complete them without the exact route for the lower value. If you fail, subtract the bottom-right value.",
+    "Harbors score at the end: 20 points if one completed ticket goes to it, 30 for two, and 40 for three or more.",
+    "Each harbor you did not build costs you 4 points.",
+    "Route points are gained when you claim a route, using the route scoring table on the board.",
+    "This map has no bonus for longest route or most completed tickets."
+  ],
+  "lookup": [
+    {
+      "q": "What is a Double-Ship card?",
+      "a": "A Ship card that can place up to two ships when used to claim a ship route. Using two of them for a 5-space route places only 5 ships."
+    },
+    {
+      "q": "Can a player claim both routes of a double route?",
+      "a": "No. Each player can claim only one route in a double route. In 2- and 3-player games, only one of the two routes can be claimed."
+    },
+    {
+      "q": "Can Wild cards be used for harbors?",
+      "a": "Yes. Wild cards can replace any of the four cards used to build a harbor."
+    },
+    {
+      "q": "What if a Travel deck runs out?",
+      "a": "Shuffle its discard pile and place it face down to create a new deck."
+    },
+    {
+      "q": "Does the World map wrap around?",
+      "a": "Yes. The western edge of the map connects to the eastern edge."
+    },
+    {
+      "q": "Is there a limit on cards in hand?",
+      "a": "No. A player may hold any number of cards at any time."
+    }
+  ]
+}

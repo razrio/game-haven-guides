@@ -1,0 +1,79 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Human Punishment: The Beginning Rulebook (First Edition)",
+  "publisher": "Godot Games",
+  "year": 2021,
+  "url": "https://kubix.com.ua/upload/iblock/ff4/8i0xjl996qsgkhigzrjf8x205jf7tkbj.pdf"
+ },
+ "gist": [
+  {
+   "title": "Your goal",
+   "text": "Help your faction win and complete your secret Objective. You need both to win. You may cooperate only where it helps your own goals."
+  },
+  {
+   "title": "Your turn",
+   "text": "Take phases in order: action, activation with dice, event, then pass the Active Player card to the left. Machine and Human phases can interrupt."
+  },
+  {
+   "title": "When it ends",
+   "text": "The game ends when an end condition is met. Factions are checked, then players reveal Loyalty and Objective cards. Only winners on the winning faction win."
+  }
+ ],
+ "setup": [
+  "Place the game board in the middle, with the Command Center beside it. Shuffle each card stack separately and place it face down.",
+  "With 3-4 players, remove the Level II Event card \"A Risky Chance\". Shuffle the Program cards, then reveal the top 3 in a row.",
+  "Each player picks a character and places its Player Board and standee in front of them. Draw 3 Personal Influence cards (4 with 5-6 players).",
+  "Roll the orange die and place your standee in any Place of the matching numbered Area. Draw 1 Program card face down.",
+  "Build the Loyalty card stack using the player-count table in the rulebook. Deal one face down to each player; do not show it to others.",
+  "Deal one face-down Objective card (your secret personal goal) to each player. Give the Leader badge to the player right of the starting player, and the General badge to the player right of the Leader."
+ ],
+ "firstTurn": [
+  "Action phase: draw Influence cards up to the number on your Player Board, from your Personal Influence deck first.",
+  "Movement: move up to your movement limit. Each move between connected Areas costs 1 step; moving between Places in one Area is free.",
+  "Actions cost Action Points: attacking an enemy in range costs 1, Area actions cost 1 or 2, and Player Board actions cost 1.",
+  "Using a Program card and discarding cost no Action Points. Discard down to your hand limit and your Program limit.",
+  "To buy, pay with red OR blue Influence cards, not both. Card values must reach the cost; extra value is lost. Ignore minus signs on red cards.",
+  "Activation phase: roll the orange, red and both white dice. The orange die picks the Area to activate; enemies already on its Spawn Locations act.",
+  "The red die picks the enemy type. The two white dice add up to a Spawn Location. If that spot is full, add 1 to the Enemy Threat Level instead.",
+  "Event phase: draw the top card of the Event deck for the current level and resolve it from top to bottom. Event cards go to the bottom of their deck after use."
+ ],
+ "scoring": [
+  "At the end, reveal the Data Chips in the Network. In each column (Alpha, Beta, Gamma), the faction with the most chips of its color wins that column.",
+  "The faction that wins the most columns wins this check. If the columns split one each, count all Data Chips in the Network instead.",
+  "If still no majority, the Outlaws win this check. Humans need a blue majority in at least 2 columns; Machines need red in at least 2.",
+  "Fallen check: 3 purple Data Chips in the Junkyard, or 2 purple there plus 2 in the Network, overrides any other victory.",
+  "Then all players reveal their Loyalty and Objective cards. Only players whose faction won and who completed their Objective are winners.",
+  "Players must reveal truthfully whether they completed their Objective."
+ ],
+ "lookup": [
+  {
+   "q": "What is Influence?",
+   "a": "Influence cards buy items and Programs, power attacks and defense, and change Events. Personal blue cards are worth 1 to 5 and red cards -1 to -5. Colors do not reveal a faction."
+  },
+  {
+   "q": "What is a Data Chip?",
+   "a": "A colored chip found in Sectors. You can move chips into the Network or the Junkyard, or equip them on your Player Board."
+  },
+  {
+   "q": "What is the Human Phase?",
+   "a": "It happens right away when the last Tier 1 slot fills. Turn the three Tier 1 chips face down, shuffle, and return them face up. Then remove Event I, so Event II is used."
+  },
+  {
+   "q": "What is the Enemy Threat Level?",
+   "a": "A counter in the Command Center that goes up when a spawn spot is already full. At 4 (skull), the Outlaws win, or Legion wins if it is in play."
+  },
+  {
+   "q": "When is an EX Event drawn?",
+   "a": "When the Riot Bar reaches a red zone, draw the top EX Event and resolve it at once. Then reset the Riot Bar to 0. EX Events give no advantage to any faction."
+  },
+  {
+   "q": "How does a skill check work?",
+   "a": "Starting with the Active Player, each player plays 0-3 face-down Influence cards. Then 2 face-down cards are added from the General deck. All are shuffled, placed face up, and totaled."
+  },
+  {
+   "q": "What if the Outlaws win?",
+   "a": "Then ALL players lose. Players cannot be Outlaws."
+  }
+ ]
+}

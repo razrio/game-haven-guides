@@ -1,0 +1,79 @@
+{
+ "checked": false,
+ "source": {
+  "title": "Splendor Game Rules (10th Anniversary Edition)",
+  "publisher": "Space Cowboys",
+  "year": 2024,
+  "url": "https://cdn.svc.asmodee.net/production-spacecowboys/uploads/2025/10/SCSPL01EN_SPLENDOR_RULES_LIGHT.pdf"
+ },
+ "gist": [
+  {
+   "title": "Your goal",
+   "text": "Be the first to reach 15 or more Prestige points. You earn Prestige from the Development cards you buy and the Noble tiles you win."
+  },
+  {
+   "title": "Your turn",
+   "text": "Do exactly one of four actions: take gems, take 2 matching gems, reserve a card, or buy a card. Then check whether you earn a Noble."
+  },
+  {
+   "title": "When it ends",
+   "text": "When a player reaches 15 Prestige at the end of their turn, finish the round so everyone has had the same number of turns. Most Prestige wins."
+  }
+ ],
+ "setup": [
+  "Shuffle each Development card deck (the cards that give bonuses and Prestige) separately. Place the 3 decks face down in the middle, with 4 cards of each level face up beside them.",
+  "Shuffle the Noble tiles and reveal 5 with 4 players, 4 with 3 players, or 3 with 2 players. Return the rest to the box.",
+  "Make the gem supply: 7 of each gem color with 4 players, 5 each with 3 players, or 4 each with 2 players. Add 5 gold pieces in every game.",
+  "Gold pieces are wild: they can stand in for any gem when buying.",
+  "The youngest player takes the First Player marker.",
+  "Keep your pieces visible to all players at all times."
+ ],
+ "firstTurn": [
+  "The First Player takes the first turn. Play then goes clockwise.",
+  "Take 3 gems of different colors. If fewer than 3 colors are left, take 2 or 1. Never take gold with this action.",
+  "Take 2 gems of the same color only if at least 4 of that color are in the supply before you take them. Never gold.",
+  "Reserve 1 Development card: take a face-up card or draw the top card of a deck unseen. Then take 1 gold if any remain. You may hold at most 3 reserved cards.",
+  "Buy 1 Development card from the middle or from your reserved cards. Pay its cost in gems, spent gems go back to the supply. Then refill the middle to 4 cards of that level.",
+  "Each card you own gives a discount of 1 gem of its color when you buy. If your bonuses cover the whole cost, take no gems back.",
+  "At the end of your turn, if your bonuses match a Noble's requirement, take 1 Noble tile. This is not an action. You may take only 1 Noble per turn.",
+  "At the end of your turn, if you have more than 10 gems and gold, return extras to the supply until you have 10."
+ ],
+ "scoring": [
+  "Your score is the Prestige on the Development cards you bought plus the Noble tiles you hold. Reserved cards you never bought do not count.",
+  "The game ends when a player has 15 or more Prestige at the end of their turn.",
+  "Play until all players have had the same number of turns. The player to the right of the First Player takes the last turn.",
+  "The player with the most Prestige wins.",
+  "If tied, the tied player who bought the fewest Development cards wins. If still tied, the tied players share the win.",
+  "Reserved cards left in your hand when the game ends carry no penalty."
+ ],
+ "lookup": [
+  {
+   "q": "What is a Noble tile?",
+   "a": "A tile with a bonus-color requirement, such as holding a set number of cards of certain colors. Meeting it at the end of your turn lets you take it. It is worth Prestige."
+  },
+  {
+   "q": "What is a bonus?",
+   "a": "The colored gem symbol in the top-right corner of a card you own. Each bonus gives a discount of 1 gem of that color on future purchases."
+  },
+  {
+   "q": "Can I hold more than 10 pieces?",
+   "a": "Yes during your turn. At the end of your turn, return extra pieces to the supply until you have 10."
+  },
+  {
+   "q": "Can I buy a card with no gems?",
+   "a": "Yes, if your bonuses cover the full cost. You take no gems back in that case."
+  },
+  {
+   "q": "How many cards are face up?",
+   "a": "4 of each level. If a deck runs out, continue with fewer than 4 cards on the table."
+  },
+  {
+   "q": "Can I take gold with the gem action?",
+   "a": "No. Gold comes only from reserving a card. You may still reserve when no gold is left."
+  },
+  {
+   "q": "How many reserved cards can I hold?",
+   "a": "Up to 3. A reserved card can leave your hand only when you buy it."
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Betrayal at Mystery Mansion Rulebook",
+    "publisher": "Avalon Hill (Wizards of the Coast)",
+    "year": 2020,
+    "url": "https://media.wizards.com/2020/ah/downloads/AH_BMM_Rulebook.pdf"
+  },
+  "gist": [
+    {
+      "title": "Your goal",
+      "text": "Heroes explore, find Clues, and start the Haunt. Then Heroes and the Monster each try to win their own way. The first side to finish its goal wins."
+    },
+    {
+      "title": "Your turn",
+      "text": "Move up to your Speed in tiles, and take actions like GIVE or TAKE. You can also discover a new tile, which ends your turn."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends when one side reaches its goal. The Monster then reads the matching ending at the back of Monster's Tome."
+    }
+  ],
+  "setup": [
+    "Each player picks one of the five Mystery Inc. characters and its character card and standee.",
+    "Attach four plastic clips to the card, each on the green starting number for Might, Speed, Brains, and Courage.",
+    "Each player takes 1 Scooby Snack and puts it on their card. The rest go in a token pile.",
+    "Place the Mystery Machine and Entrance Hall tiles apart, bumps facing each other. Put each standee on the Mystery Machine.",
+    "Shuffle the Event, Item, and Clue cards into three face-down decks. Shuffle the inside and outside tile stacks.",
+    "Choose one of the five Mystery cards and read it aloud. The youngest player takes the first turn."
+  ],
+  "firstTurn": [
+    "On your turn, you can move up to a number of tiles equal to your Speed.",
+    "Tiles are adjacent if they share an open doorway, or if both have a secret passage symbol. Walls block movement.",
+    "You can take actions before you move or at any point while moving. Each action can usually be done once per turn.",
+    "To discover a tile, reveal the top tile of your region's stack and connect it to an open doorway on your tile. Your turn ends after this.",
+    "Trait roll: roll dice equal to your trait value. Each die shows 0, 1, or 2 dots. Add the dots to get the result.",
+    "Before the result is applied, you may spend a Scooby Snack to reroll one die. You can spend more than one.",
+    "If you start your turn stunned, skip your turn, stand your standee up, and heal all your traits."
+  ],
+  "scoring": [
+    "Heroes and the Monster each have their own goal in the Haunt. Each side has a reaction box that says when it wins.",
+    "The first side to complete its goal wins the game.",
+    "Heroes who take too much damage are stunned, not eliminated. Stunned Heroes lose their next turn and heal all traits.",
+    "A Hero stunned before the Haunt begins also loses their next turn and heals all traits.",
+    "When the game ends, the Monster reads the ending that matches the winning side.",
+    "Do not read the Haunt books ahead of time. Monster's Tome is only for the Monster."
+  ],
+  "lookup": [
+    {
+      "q": "How do I gain or lose a trait?",
+      "a": "Slide the clip up or down that many spaces. A trait cannot go above its highest value. If you must lower a trait at its lowest value, you are stunned."
+    },
+    {
+      "q": "How is damage split?",
+      "a": "When you take damage, lower one trait one step. If you take more than 1 damage, you may split it among your traits however you like."
+    },
+    {
+      "q": "When does the Haunt start?",
+      "a": "When you draw a Clue, roll dice equal to all Clues carried by all players. On a 5 or higher the Haunt begins. The ninth Clue starts it with no roll."
+    },
+    {
+      "q": "How is the Haunt number found?",
+      "a": "Find the Clue you drew on the back of the Mystery card. The number to its right is the Haunt to play in Secrets of Survival."
+    },
+    {
+      "q": "Can I fight or search?",
+      "a": "Not by default. Players can only GIVE and TAKE unless the Haunt says otherwise."
+    },
+    {
+      "q": "What are Scooby Snacks used for?",
+      "a": "You can return a Scooby Snack to the token pile to reroll one die. You may GIVE and TAKE Scooby Snacks like Item cards."
+    }
+  ]
+}

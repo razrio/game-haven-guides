@@ -1,0 +1,73 @@
+{
+  "checked": false,
+  "source": {
+    "title": "7 Wonders: Cities Rules",
+    "publisher": "Repos Production",
+    "year": 2012,
+    "url": "https://cdn.1j1ju.com/medias/de/f6/ee-7-wonders-cities-rulebook.pdf"
+  },
+  "gist": [
+    {
+      "title": "Goal",
+      "text": "Cities is an expansion for 7 Wonders. Victory conditions stay the same as the base game: the player with the highest total points wins."
+    },
+    {
+      "title": "Your turn",
+      "text": "Turns work as in the base game. Each player is dealt 8 cards per Age instead of 7, so you get one extra card to play each Age."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends after the Age III conflict phase, as in the base game. Each player totals their points, and the highest total wins."
+    }
+  ],
+  "setup": [
+    "Add as many black City cards to each Age deck as there are players. Pick them at random without looking; set the rest aside unseen.",
+    "Add the new Guilds to the old ones. The number of Guilds in play stays at players plus 2.",
+    "Add the Petra and Byzantium Wonder boards to the boards you already have.",
+    "Place the Debt and Diplomacy tokens in the middle of the table with the coins and Conflict tokens.",
+    "Leaders can be used with Cities, but the rules suggest setting them aside for your first game."
+  ],
+  "firstTurn": [
+    "Coin losses: a card with a coin symbol makes each opponent pay that many coins to the bank at the end of the turn.",
+    "An opponent who cannot pay takes one Debt token for each unpaid coin. They may pay part in coins and take Debt tokens for the rest.",
+    "The player who puts a coin-loss card into play is never affected by that card.",
+    "Coin losses are resolved at the end of the turn, after players have played cards and paid for trade.",
+    "Diplomacy: a player who plays a Diplomacy card takes a Diplomacy token from the bank and places it on their board.",
+    "At the next Conflict, a player holding a Diplomacy token skips the fight and discards it. Their two neighbors then fight each other.",
+    "A player with a Diplomacy token must use it at the next Conflict, even if they are militarily stronger.",
+    "If only 2 players are left in a Conflict, they face each other once and each take a single Conflict token."
+  ],
+  "scoring": [
+    "Debt tokens cost points at the end of the game: a -1 token costs 1 point and a -5 token costs 5 points.",
+    "Add Debt tokens to the coin line of your scorecard, so coins and debts are one number.",
+    "Points from black City cards are totaled together with the points from white Leader cards.",
+    "Some City cards score at the end. The Guild of Shadows scores 1 point per black card in the two neighboring cities.",
+    "The score booklet is used to add points from some City cards and to record team scores."
+  ],
+  "lookup": [
+    {
+      "q": "How many cards does each player get per Age?",
+      "a": "8 instead of 7. Each player plays one extra card in each Age."
+    },
+    {
+      "q": "Is a player affected by a coin loss they caused?",
+      "a": "No. The player who puts that card into play is never affected by it."
+    },
+    {
+      "q": "When are coin losses resolved?",
+      "a": "At the end of the turn, after players have played their cards and paid for trade or gained money."
+    },
+    {
+      "q": "How many players can play Cities?",
+      "a": "Up to 8 at once. For 8 players, use the 7-player setup and deal 7 cards per Age, playing 6 of them."
+    },
+    {
+      "q": "Does a Diplomacy token change the Conflict for the two neighbors?",
+      "a": "Yes. The player with the token is skipped, so the two neighboring cities compare their military strength as if they were next to each other."
+    },
+    {
+      "q": "Can Cities be played with the team variant?",
+      "a": "Yes. Team play is for 4, 6 or 8 players, with teammates sitting next to each other."
+    }
+  ]
+}

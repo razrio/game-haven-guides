@@ -1,0 +1,75 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Equinox Rulebook",
+    "publisher": "Plan B Games",
+    "year": 2023,
+    "url": "https://cdn.svc.asmodee.net/production-nextmove/uploads/sites/4/2024/06/EN-Equinox-Rulebook_compressed.pdf"
+  },
+  "gist": [
+    {
+      "title": "Your goal",
+      "text": "Score the most prestige points (PP) by betting on creatures that are still in the race at the end. Earlier bets are worth more points."
+    },
+    {
+      "title": "Your turn",
+      "text": "Each turn has five phases: predict, play a card, discard, draw back to 8 cards, and check for an elimination. Play goes clockwise."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends after round 5, or when the draw deck is empty. Each prediction on a creature still in play scores PP. The most PP wins."
+    }
+  ],
+  "setup": [
+    "Each player picks a color and takes its 5 prediction pebbles. Pebbles are your bets on creatures.",
+    "Pick 8 of the 14 Champion cards at random or by agreement. Return the others and their Creature cards to the box.",
+    "Lay the Row cards in a column. Put the 8 Champion cards in a row beside them, then the Tree and Chameleon overview cards.",
+    "Shuffle the remaining Creature, Chameleon, and Tree cards into a face-down draw deck. Each player draws 8 cards as their hand.",
+    "Keep the Disappearance cards within easy reach.",
+    "The first player is the one whose birthday is closest to the next equinox."
+  ],
+  "firstTurn": [
+    "Phase 1: make a regular prediction by placing a pebble on the intersection of the current row and a creature still in play.",
+    "Only one regular prediction per creature per round. Each pebble can be used only once per game.",
+    "Phase 2: play a Creature card in the column of a creature still in play. Only the top card of a column sets its strength.",
+    "You cannot play a card in the column of an eliminated creature.",
+    "Phase 3: discard up to 3 Creature cards that belong to eliminated creatures.",
+    "Phase 4: draw cards until you have 8 in hand.",
+    "Phase 5: a creature is eliminated when every column still in play has a card in this row and only one visible card has the lowest strength.",
+    "If two visible cards tie for the lowest strength, no creature is eliminated and the round continues."
+  ],
+  "scoring": [
+    "A prediction is worth PP based on its round: round 1 is 4 PP, round 2 is 3, round 3 is 2, round 4 is 1, round 5 is 0.",
+    "A prediction scores only if its creature is still in play at the end of the game.",
+    "A secret prediction is worth 5 PP if its creature is still in play.",
+    "The controller of a creature is the player with the highest total prestige in its column. Ties for highest mean no controller.",
+    "Unrevealed secret predictions do not count toward the controller's total.",
+    "The player with the most PP wins. Ties are broken by the rules in the lookup section."
+  ],
+  "lookup": [
+    {
+      "q": "What is a secret prediction?",
+      "a": "In round 1 only, play a face-down Creature card with one of your pebbles on it, and skip playing a card that turn. Reveal it later by discarding it."
+    },
+    {
+      "q": "Who can use a creature's special power?",
+      "a": "Only its controller, and only when they play a Creature card of that creature from their hand. A Chameleon card does not activate it."
+    },
+    {
+      "q": "What does a Chameleon card do?",
+      "a": "Play it in a creature's column as if it were a Creature card of that creature. It does not activate the creature's special power and cannot go in an eliminated creature's column."
+    },
+    {
+      "q": "How is a tie for the winner broken?",
+      "a": "The player with a secret prediction on a creature still in play wins. If still tied, compare pebbles in row 1, then row 2, and so on. A tie after row 5 is shared."
+    },
+    {
+      "q": "What if my hand has only eliminated creatures?",
+      "a": "Show your hand to the other players and skip the card play. You cannot skip this phase if you have any playable card."
+    },
+    {
+      "q": "What happens when the draw deck runs out?",
+      "a": "The game ends at once. No creature is eliminated that round, so more than three creatures may still be in play at the end."
+    }
+  ]
+}

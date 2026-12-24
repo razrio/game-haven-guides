@@ -1,0 +1,75 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Red RiSiNg Rulebook r17",
+    "publisher": "Stonemaier Games",
+    "year": 2021,
+    "url": "https://www.dropbox.com/sh/wcj2cqeye3n3oyo/AADD321asNtOlPlNtpXURVU7a?dl=0"
+  },
+  "gist": [
+    {
+      "title": "Goal",
+      "text": "Score the most points from the character cards in your hand, plus points for Helium, Sovereignty, the Fleet Track and Influence."
+    },
+    {
+      "title": "Your turn",
+      "text": "Take one action: Lead or Scout. Lead means deploying a card from your hand, then gaining a card from a location or the deck."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends when the end-game triggers are met. Each player then takes the same number of turns, and scoring begins."
+    }
+  ],
+  "setup": [
+    "Place the board, shuffle the character deck face down on it, and place the Rising die beside it.",
+    "On each location (Jupiter, Mars, Luna and The Institute), place 2 character cards face up. They overlap.",
+    "Draw 5 character cards as your private starting hand. Gain a random house tile, then the matching reference card, Fleet token and Influence tokens.",
+    "Place your Fleet token on 0 of the Fleet Track. Put the Helium tokens in a supply below the deck, and place the Sovereign token nearby.",
+    "Start with your 10 Influence tokens in your personal supply.",
+    "In a 2-player game, place 3 Influence tokens of an unused house on The Institute as a neutral house."
+  ],
+  "firstTurn": [
+    "On your turn, take either the Lead action or the Scout action.",
+    "Lead: deploy one card from your hand face up on any location. It covers the older card except that card's name, color and core value.",
+    "After deploying, gain the top card of a location you did not deploy to this turn, then gain that location's bonus.",
+    "Or gain the top card of the deck, then roll the Rising die and gain the bonus shown.",
+    "Scout: reveal the top card of the deck and place it, without deploying, on any location. Then gain that location's bonus.",
+    "Location bonuses: Jupiter advances once on the Fleet Track, Mars gives 1 Helium, Luna gives the Sovereign token, and The Institute gives 1 Influence.",
+    "Bonuses from Lead or Scout only count when you take those actions, not when a card tells you to gain from a location.",
+    "A deploy ability that says 'end your turn' means you may not gain the top card and its bonus."
+  ],
+  "scoring": [
+    "Cards: add each card's core value and end-game abilities. Holding more than 7 cards costs 10 points for each extra card.",
+    "Helium: 3 points for each Helium token you hold.",
+    "Sovereignty: 10 points if you hold the Sovereign token.",
+    "Fleet Track: points by position, from 0 to 43. For example, position 5 is worth 15 points.",
+    "Influence: most Influence at The Institute scores 4 points per Influence, second most scores 2 per Influence, and all others score 1 per Influence.",
+    "Starting with the first player, each player triggers their end-of-game abilities in any order they choose."
+  ],
+  "lookup": [
+    {
+      "q": "What does 'banish' mean?",
+      "a": "It removes the card from the game for now. Banished cards are kept face up in an area near the board."
+    },
+    {
+      "q": "What does 'reveal' mean?",
+      "a": "Show the card to all opponents. Unless the card says otherwise, it returns to your hand."
+    },
+    {
+      "q": "What if I cannot use a card's deploy ability?",
+      "a": "You may still deploy the card and ignore the ability."
+    },
+    {
+      "q": "What if the deck runs out?",
+      "a": "The deck is no longer an option to draw from or interact with."
+    },
+    {
+      "q": "Can a resource-trade deploy action happen twice in one turn?",
+      "a": "No. Deploy actions that trade resources, such as Sponsor and Stock Broker, may only be taken once per turn."
+    },
+    {
+      "q": "Is 0 an odd or even number for card effects?",
+      "a": "0 is an even number."
+    }
+  ]
+}
