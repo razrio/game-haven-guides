@@ -1,0 +1,139 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Ark Nova",
+    "publisher": "Feuerland Spiele (distributed by Capstone Games)",
+    "year": 2021,
+    "url": "https://www.feuerland-spiele.de/fileadmin/game/Arche_Nova/Arche_Nova_Rules_EN_Low_2022_01.pdf"
+  },
+  "gist": [
+    {
+      "title": "Goal",
+      "text": "Build a zoo that scores high appeal and supports conservation. Your score is your appeal minus a target number. Highest score wins."
+    },
+    {
+      "title": "Your turn",
+      "text": "Pick one of your 5 action cards. Its slot number (1 to 5) is the action's strength. Do that action, then move the card to slot 1."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends when your appeal and conservation counters are in the same scoring area or have crossed. Then final turns and final scoring follow."
+    }
+  ],
+  "setup": [
+    {
+      "title": "Break token",
+      "text": "Put the Break token on the start space of the Break track that matches your player count. It counts down to the next break."
+    },
+    {
+      "title": "Bonus tiles",
+      "text": "Shuffle the 9 Bonus tiles. Place 4 face up on the 4 blank yellow spaces. Return the other 5 to the box."
+    },
+    {
+      "title": "Zoo card display",
+      "text": "Shuffle the Zoo cards into a face-down deck. Deal 6 face down onto the display, then turn them face up once everyone has chosen hand cards."
+    },
+    {
+      "title": "Zoo map",
+      "text": "Each player takes a random Map A zoo map. Return the other maps to the box. Map A is the easy map for a first game."
+    },
+    {
+      "title": "Action cards",
+      "text": "Each player takes the 5 Action cards side I up. Put the Animals card in the slot showing 1, the rest randomly in the other slots."
+    },
+    {
+      "title": "Hand cards",
+      "text": "Draw 8 Zoo cards and keep 4 as your hand. Discard the other 4 face up. Keep your hand hidden from other players."
+    }
+  ],
+  "firstTurn": [
+    {
+      "title": "Pick an action",
+      "text": "Each turn you perform exactly one action with one of your 5 Action cards. Doing nothing is not allowed."
+    },
+    {
+      "title": "Action strength",
+      "text": "A card's strength is the number on its slot, from 1 on the far left to 5 on the far right. The further right, the stronger the action."
+    },
+    {
+      "title": "Using X-tokens",
+      "text": "Before performing, you may spend X-tokens. Each adds 1 to the action's strength. You can hold at most 5 X-tokens."
+    },
+    {
+      "title": "Card to slot 1",
+      "text": "After the action, move the used card to slot 1. Shift the cards that were left of it one slot to the right."
+    },
+    {
+      "title": "Cards action",
+      "text": "Move the Break token 2 spaces, then draw cards from the deck or snap one card from the display. Snapping needs strength 5."
+    },
+    {
+      "title": "Build action",
+      "text": "Pay 2 money per space a building covers. Each new building must touch one of your buildings, or a border space if it is your first."
+    },
+    {
+      "title": "Animals action",
+      "text": "Play Animal cards from your hand into empty enclosures of at least their size. Pay each animal's cost, then flip that enclosure to its occupied side."
+    },
+    {
+      "title": "Breaks",
+      "text": "When the Break token reaches its last space, finish your turn and then a break happens. In the break you discard down to 3 cards, then take income."
+    }
+  ],
+  "scoring": [
+    {
+      "title": "Scoring areas",
+      "text": "A scoring area is one Conservation track space plus the Appeal spaces next to it. If your two counters share an area or have crossed, the game ends."
+    },
+    {
+      "title": "Final turns",
+      "text": "If the game ends on your turn, every other player gets one more turn. If it ends in a break, every player gets one more turn."
+    },
+    {
+      "title": "Final Scoring cards",
+      "text": "Add the conservation points from your Final Scoring cards, up to 4 per card. Also count cards with the end-of-game icon."
+    },
+    {
+      "title": "Target number",
+      "text": "Find the lowest appeal value in the scoring area of your conservation counter. This is your target number."
+    },
+    {
+      "title": "Victory points",
+      "text": "Your victory points equal your appeal minus the target number. Highest total wins."
+    },
+    {
+      "title": "Ties",
+      "text": "On a tie, the tied player who supported the most conservation projects wins. If still tied, they share the victory."
+    }
+  ],
+  "lookup": [
+    {
+      "q": "How many cards can I hold?",
+      "a": "Your hand limit is 3 cards. A university lets you hold 5. Extra cards are discarded during a break."
+    },
+    {
+      "q": "Can I build on rock or water?",
+      "a": "No. Rock (R) and water (W) spaces can never be built on. Some animals need an enclosure next to them."
+    },
+    {
+      "q": "How do I get an X-token?",
+      "a": "Reach the last Break track space, or use the X-token action to take exactly 1 X-token by moving any card to slot 1."
+    },
+    {
+      "q": "How do I take a partner zoo?",
+      "a": "Use an active association worker on the partner zoo task, with action strength at least its value. Take one from a continent you lack. Maximum 4 partner zoos."
+    },
+    {
+      "q": "When do my workers come back?",
+      "a": "In every break, all your association workers return to your zoo map and become active again."
+    },
+    {
+      "q": "Can I play cards from the display?",
+      "a": "Only after upgrading that action, and only within your reputation range. Pay the folder's number in money extra."
+    },
+    {
+      "q": "Can I donate more than once?",
+      "a": "No. One donation per Association action, after at least one association task that action, and only with the upgraded Association action."
+    }
+  ]
+}

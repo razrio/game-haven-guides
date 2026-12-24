@@ -1,0 +1,139 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Dune: Imperium Rulebook",
+    "publisher": "Dire Wolf Digital",
+    "year": 2020,
+    "url": "https://d19y2ttatozxjp.cloudfront.net/pdfs/DUNE_IMPERIUM_Rules_2020_10_26.pdf"
+  },
+  "gist": [
+    {
+      "title": "Goal",
+      "text": "Earn Victory Points (VP) by winning Conflicts, gaining Influence and making Alliances. The player with the most VP at the end wins."
+    },
+    {
+      "title": "Your turn",
+      "text": "On your turn, either play a card to send an Agent to an empty board space, or take a Reveal turn. A Reveal turn ends your turns for that phase."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends after a round in which a player has 10 or more VP, or the Conflict Deck is empty. Ties are broken by spice, Solari, water, then garrisoned troops."
+    }
+  ],
+  "setup": [
+    {
+      "title": "Board and decks",
+      "text": "Place the game board. Shuffle the Intrigue Deck face down. Shuffle the Imperium Deck and deal five cards face up as the Imperium Row, the cards you can buy."
+    },
+    {
+      "title": "Build the Conflict Deck",
+      "text": "Place four shuffled Conflict III cards face down on the board. On top, put five shuffled Conflict II cards, then one Conflict I card. Return unused Conflict cards unseen."
+    },
+    {
+      "title": "Starting decks",
+      "text": "Each player shuffles their 10-card starting deck and places it face down in their supply, to the left of their Leader."
+    },
+    {
+      "title": "Choose colors and Leaders",
+      "text": "Each player takes a color and a Leader. For a first game, choose a Leader with one icon: Paul Atreides, Glossu 'The Beast' Rabban, Earl Memnon Thorvald or Count Ilban Richese."
+    },
+    {
+      "title": "Agents and Influence",
+      "text": "Place two Agents on your Leader and your third Agent (Swordmaster) beside the board. Put one cube on the bottom of each Faction's Influence track (Influence is your standing with that Faction)."
+    },
+    {
+      "title": "Score and first player",
+      "text": "Put one disc on Score space 1 (4 players) or 0 (otherwise). Put 3 troops in your garrison (your troops on the board), rest in supply. Take 1 water. Randomly choose the first player."
+    }
+  ],
+  "firstTurn": [
+    {
+      "title": "Start of round",
+      "text": "Reveal the top Conflict card and place it face up by the Conflict Deck. Each player draws five cards from their own deck as their hand."
+    },
+    {
+      "title": "Agent turn",
+      "text": "Play one card from hand and send an Agent from your Leader to an empty board space showing a matching icon in its upper left corner. Pay any cost first."
+    },
+    {
+      "title": "Board space effect",
+      "text": "You get the space's effects and the card's Agent box effects, in any order. If the space belongs to a Faction, move your cube one space up its Influence track."
+    },
+    {
+      "title": "Reveal turn",
+      "text": "Take a Reveal turn when you have no Agents left, or choose to. Reveal your hand, resolve the Reveal boxes, total your strength, then discard the cards in front of you."
+    },
+    {
+      "title": "Spending Persuasion",
+      "text": "Persuasion buys cards: spend it to acquire a card from the Imperium Row, Arrakis Liaison or The Spice Must Flow. Bought cards go to your discard pile."
+    },
+    {
+      "title": "Combat",
+      "text": "Each troop in the Conflict is worth 2 strength and each sword revealed is worth 1. Highest strength takes the top reward, second place the second reward."
+    },
+    {
+      "title": "Makers phase",
+      "text": "Each Maker space (The Great Flat, Hagga Basin, Imperial Basin) with no Agent gains 1 bonus spice from the bank."
+    },
+    {
+      "title": "Recall and next round",
+      "text": "Return the Mentat to its space, recall all Agents to your Leader, then pass the First Player marker clockwise. Start the next round unless the game has ended."
+    }
+  ],
+  "scoring": [
+    {
+      "title": "Victory Points",
+      "text": "Track VP with your Score marker: move it up one space for each Victory Point gained, and down one for each one lost."
+    },
+    {
+      "title": "Influence rewards",
+      "text": "At 2 Influence with a Faction you gain 1 VP, lost if you drop below 2. At 4 Influence you gain that track's bonus, which stays even if you drop."
+    },
+    {
+      "title": "Alliances",
+      "text": "The first player to reach 4 Influence with a Faction takes its Alliance token and the VP on it. If an opponent passes you there, the token and its VP go to them."
+    },
+    {
+      "title": "Conflict rewards",
+      "text": "After Combat, the highest-strength player gets the top reward on the Conflict card, and second place gets the second reward. Zero strength earns nothing."
+    },
+    {
+      "title": "End of game",
+      "text": "When the game ends, play any Endgame Intrigue cards you hold. Then the player with the most VP wins."
+    },
+    {
+      "title": "Tie breaks",
+      "text": "If VP are tied, compare spice first, then Solari, then water, then garrisoned troops. The rulebook lists these tiebreakers in that order."
+    }
+  ],
+  "lookup": [
+    {
+      "q": "Can I send an Agent to a space that already has one?",
+      "a": "No. You can't send an Agent to a board space that already has an Agent on it."
+    },
+    {
+      "q": "What if I can't pay a space's cost?",
+      "a": "You can't send that Agent there. Costs must be paid before any effects resolve."
+    },
+    {
+      "q": "When can I play a Plot Intrigue card?",
+      "a": "At any point during one of your own Agent turns or Reveal turns in the Player Turns phase."
+    },
+    {
+      "q": "When can I play a Combat Intrigue card?",
+      "a": "Only during Combat. Each player with a troop in the Conflict may play any number, starting with the First Player."
+    },
+    {
+      "q": "Can I use both halves of a card on one turn?",
+      "a": "No. On an Agent turn use only the Agent box. On a Reveal turn use only the Reveal box."
+    },
+    {
+      "q": "Do my troops return to my garrison after Combat?",
+      "a": "No. After rewards, each player takes their troops from the Conflict to their supply, not their garrison."
+    },
+    {
+      "q": "What happens to unused Persuasion?",
+      "a": "It is lost. Persuasion can't be saved, so spend it on your Reveal turn or lose it."
+    }
+  ]
+}

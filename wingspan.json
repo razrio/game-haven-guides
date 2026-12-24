@@ -1,0 +1,135 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Wingspan Rulebook (r24)",
+    "publisher": "Stonemaier Games",
+    "year": 2019,
+    "url": "https://stonemaiergames.com/games/wingspan/rules"
+  },
+  "gist": [
+    {
+      "title": "Your goal",
+      "text": "Finish the 4 rounds with the most points. Points come from birds, bonus cards, round goals, eggs, cached food and tucked cards."
+    },
+    {
+      "title": "Your turn",
+      "text": "On your turn, use one of four actions. Each action uses one action cube, a wooden marker you place on your player mat."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends after round 4. The most points wins. Ties go to the player with the most unused food tokens."
+    }
+  ],
+  "setup": [
+    {
+      "title": "Bird tray and deck",
+      "text": "Shuffle the bird cards into a deck next to the bird tray. Place 3 face-up bird cards in the tray."
+    },
+    {
+      "title": "Supply and birdfeeder",
+      "text": "Put all food and egg tokens in the supply, a shared pool. Toss the 5 food dice into the birdfeeder dice tower."
+    },
+    {
+      "title": "Pick goal board side",
+      "text": "Green is the default, with 1st to 3rd place scoring. Blue gives 1 point per item and suits new players."
+    },
+    {
+      "title": "Place goal tiles",
+      "text": "Shuffle the goal tiles without looking. Place one, random side up, on each of the four blank spaces. Return extra tiles to the box."
+    },
+    {
+      "title": "Each player's starting cards",
+      "text": "Each player takes a player mat, 8 action cubes of one color, 5 random bird cards, 2 random bonus cards and 5 food tokens, one of each type."
+    },
+    {
+      "title": "Keep your starting hand",
+      "text": "Keep up to 5 bird cards, discarding 1 food token for each bird kept. Keep 1 bonus card. Give the first-player token to a random player."
+    }
+  ],
+  "firstTurn": [
+    {
+      "title": "Pick one action",
+      "text": "Each turn, take one action: play a bird, gain food, lay eggs, or draw bird cards. Place your cube on that row of your player mat."
+    },
+    {
+      "title": "Play a bird",
+      "text": "Place your cube above a column. Pay the bird's food, plus 1 egg in column 2 or 3, or 2 eggs in column 4 or 5. Column 1 is free."
+    },
+    {
+      "title": "Where a bird goes",
+      "text": "Put the bird in the leftmost empty space of its habitat: forest, grassland or wetland. Each habitat holds up to 5 birds."
+    },
+    {
+      "title": "Gain food",
+      "text": "Place your cube on the leftmost empty slot of the gain food row. Take a die from the birdfeeder for each food shown and gain the matching food token."
+    },
+    {
+      "title": "Lay eggs",
+      "text": "Place your cube on the leftmost empty slot of the lay eggs row. Take that many eggs from the supply and place them on birds with room."
+    },
+    {
+      "title": "Draw bird cards",
+      "text": "Place your cube on the leftmost empty slot of the draw cards row. Draw that many cards from the 3 face-up cards or the deck. There is no hand limit."
+    },
+    {
+      "title": "Use brown powers",
+      "text": "Then move right to left along that row, using each brown power you want. Brown powers are optional. Leave your cube at the far left."
+    },
+    {
+      "title": "Fewer turns each round",
+      "text": "Each player gets 8 turns in round 1, 7 in round 2, 6 in round 3 and 5 in round 4. Turns go clockwise."
+    }
+  ],
+  "scoring": [
+    {
+      "title": "Round end steps",
+      "text": "When all cubes are used, remove them. Score the round goal, discard face-up birds and refill the tray, then pass the first-player token clockwise."
+    },
+    {
+      "title": "Scoring a round goal",
+      "text": "Each player places a cube on the goal board. Green: 1st to 3rd place score points. Blue: 1 point per item, max 5. You need at least 1 item to score."
+    },
+    {
+      "title": "Green goal ties",
+      "text": "Tied players share a place. Add the points for that place and the next place, divide by the number tied, and round down. Skip the next place."
+    },
+    {
+      "title": "Points at game end",
+      "text": "Score birds' printed points, bonus cards, round goals, 1 point per egg, 1 point per cached food token and 1 point per tucked card."
+    },
+    {
+      "title": "Breaking ties",
+      "text": "Ties go to the player with the most unused food tokens. If players are still tied, they share the victory."
+    }
+  ],
+  "lookup": [
+    {
+      "q": "Can I use 2 food to pay for 1 food?",
+      "a": "Yes, but only when playing a bird: any 2 food tokens count as 1 food token of any type."
+    },
+    {
+      "q": "What does a wild food cost mean?",
+      "a": "A wild food icon in a bird's cost lets you use any of the 5 food types for that cost."
+    },
+    {
+      "q": "Do bird powers trigger when I play a bird?",
+      "a": "Only white WHEN PLAYED powers trigger then. Brown powers wait for the row, and pink powers trigger on opponents' turns."
+    },
+    {
+      "q": "Can I spend cached food?",
+      "a": "No. A cached food token is worth 1 point at game end. If the supply of food tokens runs out, cache spare cards instead."
+    },
+    {
+      "q": "Can I reroll the birdfeeder?",
+      "a": "If the dice in the tray all show the same face, you may first throw all 5 dice back before gaining food."
+    },
+    {
+      "q": "What happens to eggs over a bird's limit?",
+      "a": "Eggs beyond a bird's egg limit are lost. A bird never holds more eggs than its limit."
+    },
+    {
+      "q": "Is there a hand limit?",
+      "a": "No. There is no hand limit for bird cards."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "checked": false,
+  "source": {
+    "title": "Cover Your Kingdom",
+    "publisher": "Grandpa Beck's Games",
+    "year": 2021,
+    "url": "https://cdn.shopify.com/s/files/1/0565/3230/4053/files/cyk_rulebook_optimized.pdf"
+  },
+  "gist": [
+    {
+      "title": "Goal",
+      "text": "Settle Clans (two or more matching Creatures) into your Highland and Lowland, the two halves of your Kingdom. Magic is the total gem value of your Creatures. Most magic wins."
+    },
+    {
+      "title": "Your turn",
+      "text": "Take one or two actions from Settle, Recruit, Hire, Add, or Discard. Then refill your hand to six cards and pass the Crown left."
+    },
+    {
+      "title": "When it ends",
+      "text": "The game ends when the draw pile is empty and every Ruler has played all their cards. Then everyone counts magic."
+    }
+  ],
+  "setup": [
+    {
+      "title": "Take your Kingdom",
+      "text": "Each player is a Ruler. Take one Kingdom board and one player aid."
+    },
+    {
+      "title": "Set extras aside",
+      "text": "Remove the tokens. Ignore the Kingdom Powers. Both are used only in the advanced rules."
+    },
+    {
+      "title": "Shuffle the deck",
+      "text": "Remove the Blank Creature card. Shuffle the rest of the deck."
+    },
+    {
+      "title": "Deal six cards",
+      "text": "Deal six cards to each Ruler, face down. These are your hand."
+    },
+    {
+      "title": "Make the draw pile",
+      "text": "Place the rest of the deck face down in the center of the table. This is the draw pile."
+    },
+    {
+      "title": "Choose who goes first",
+      "text": "Give the Ruler's Crown, a turn reminder, to the player who goes first. Choose them by agreement."
+    }
+  ],
+  "firstTurn": [
+    {
+      "title": "Choose your actions",
+      "text": "On your turn, take one or two actions: Settle, Recruit, Hire, Add, or Discard. You may take the same action twice."
+    },
+    {
+      "title": "Settle: form a Clan",
+      "text": "Clanning Creatures (solid gems) pair up: two matching ones from your hand, or one with the matching top discard. Wild Creatures (rainbow gems) pair with any."
+    },
+    {
+      "title": "Place and stack Clans",
+      "text": "Place each Clan in the Land matching its card symbol. Pigxies and Hentaurs may go in either Land. Stack each new Clan crosswise on top of your stack, keeping the gem below visible."
+    },
+    {
+      "title": "Recruit: steal a Clan",
+      "text": "Place a matching Clanning Creature or a Wild beside a rival's top Clan. You need one Clan of your own, and their Kingdom needs two or more Clans. Clans beneath the top one are safe."
+    },
+    {
+      "title": "Counter: defend your Clan",
+      "text": "The target may counter with a matching Creature or Wild on top. Players keep adding cards; the last one to play wins the Clan and all cards played. A Clanning Creature must end on top."
+    },
+    {
+      "title": "Add: grow your Clan",
+      "text": "Add a matching Clanning Creature from your hand to your top Clan. Wilds cannot be added. If the Clan is Pigxies or Hentaurs, you may move it to your other Land at that time."
+    },
+    {
+      "title": "Hire: use a Creature",
+      "text": "Play a Creature for Hire from your hand to perform its action, then place it in the retired pile (a second discard pile). Unless its text says otherwise, it cannot be countered."
+    },
+    {
+      "title": "Discard and refill",
+      "text": "Discard one Clanning Creature face up, then draw one card from the draw pile. At turn's end, refill your hand to six and pass the Crown left."
+    }
+  ],
+  "scoring": [
+    {
+      "title": "Count your magic",
+      "text": "Add up the gem numbers on the Creatures in your stacks. Creatures for Hire have no magic value."
+    },
+    {
+      "title": "Most magic wins",
+      "text": "The Ruler with the most magic wins the contest and gets to wear the Crown."
+    },
+    {
+      "title": "Tie: most Creatures wins",
+      "text": "If Rulers tie on magic, the Ruler with the most total Creatures wins."
+    }
+  ],
+  "lookup": [
+    {
+      "q": "Can I recruit from any Kingdom?",
+      "a": "Yes, if it has two or more Clans and you have a Clan. With 6-8 Rulers, Recruit only works on the four nearest seats, two per side. Hires may target any Kingdom."
+    },
+    {
+      "q": "Can Wilds be added to a Clan?",
+      "a": "Not with Add. Wilds join a Clan only when settling, recruiting, or countering. Always place a Wild below the Clanning Creatures in a Clan."
+    },
+    {
+      "q": "Can I retry a failed recruit?",
+      "a": "No. If a recruit fails on your first action, you cannot target that same Clan again that turn, in any way."
+    },
+    {
+      "q": "Can I draw during a challenge?",
+      "a": "No. You may not draw new cards while a challenge is going on."
+    },
+    {
+      "q": "Can I draw from the discard pile?",
+      "a": "No. Draw only from the draw pile. The top discard card can be used to settle a Clan."
+    },
+    {
+      "q": "Can a Creature for Hire be countered?",
+      "a": "Usually not. Grumbledalf's Elves can be countered by sacrificing a Spydra, or two matching Creatures, or CerbeRussel Terriers."
+    },
+    {
+      "q": "How many cards do I hold?",
+      "a": "Six. At the end of your turn, refill your hand to six from the draw pile. If the draw pile is empty, you simply stop drawing."
+    },
+    {
+      "q": "What is a Spydra?",
+      "a": "A rare Wild Creature. In a challenge it counts as two Creatures. Only another Spydra, or two Creatures matching the targeted Clan (one may be a CerbeRussel Terrier), can counter it."
+    }
+  ]
+}
